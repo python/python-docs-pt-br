@@ -74,7 +74,7 @@
     │   ├── sorting.po                    54.0% translated   50/92
     │   └── unicode.po                    20.0% translated  30/145
     ├── installing/  100.00% done
-    ├── library/  54.22% done
+    ├── library/  54.21% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   97.0% translated 409/420
@@ -209,7 +209,7 @@
     │   ├── sys.po                        96.0% translated 468/483
     │   ├── syslog.po                     80.0% translated   25/31
     │   ├── tarfile.po                    54.0% translated 201/368
-    │   ├── tempfile.po                   10.0% translated    9/90
+    │   ├── tempfile.po                    9.0% translated    9/91
     │   ├── termios.po                    83.0% translated   25/30
     │   ├── test.po                       26.0% translated 102/381
     │   ├── textwrap.po                   98.0% translated   57/58
@@ -225,7 +225,7 @@
     │   ├── tracemalloc.po                13.0% translated  21/156
     │   ├── turtle.po                     66.0% translated 374/561
     │   ├── types.po                      98.0% translated 103/105
-    │   ├── typing.po                     95.0% translated 792/833
+    │   ├── typing.po                     94.0% translated 791/833
     │   ├── unicodedata.po                60.0% translated   26/43
     │   ├── unittest.mock-examples.po     10.0% translated  19/182
     │   ├── unittest.mock.po              22.0% translated 101/448
@@ -261,7 +261,7 @@
     │   ├── mac.po                        98.0% translated   94/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.82% done
+    └── whatsnew/  47.81% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -274,7 +274,7 @@
         ├── 3.11.po                       99.0% translated 772/776
         ├── 3.12.po                       99.0% translated 848/851
         ├── 3.13.po                       99.0% translated 928/933
-        ├── 3.14.po                       99.0% translated 1056/1057
+        ├── 3.14.po                       99.0% translated 1056/1059
         ├── 3.2.po                        11.0% translated  66/576
         ├── 3.3.po                        19.0% translated 134/682
         ├── 3.4.po                        94.0% translated 490/517
@@ -283,4 +283,4 @@
         ├── 3.7.po                        43.0% translated 247/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  26.0% translated 3872/14869
+        └── changelog.po                  26.0% translated 3872/14870
