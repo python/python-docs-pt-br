@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Python 3.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 22:52+0000\n"
+"POT-Creation-Date: 2026-11-29 21:30+0000\n"
 "PO-Revision-Date: 2025-09-16 00:01+0000\n"
 "Last-Translator: Rafael Fontenelle <rffontenelle@gmail.com>, 2026\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/python-doc/"
@@ -104,9 +104,9 @@ msgstr ""
 #: ../../library/sys.rst:70 ../../library/sys.rst:343 ../../library/sys.rst:413
 #: ../../library/sys.rst:843 ../../library/sys.rst:861
 #: ../../library/sys.rst:1137 ../../library/sys.rst:1793
-#: ../../library/sys.rst:2091 ../../library/sys.rst:2106
-#: ../../library/sys.rst:2114 ../../library/sys.rst:2155
-#: ../../library/sys.rst:2172 ../../library/sys.rst:2425
+#: ../../library/sys.rst:2100 ../../library/sys.rst:2115
+#: ../../library/sys.rst:2123 ../../library/sys.rst:2164
+#: ../../library/sys.rst:2181 ../../library/sys.rst:2434
 msgid "Availability"
 msgstr "Disponibilidade"
 
@@ -1565,16 +1565,16 @@ msgstr ""
 
 #: ../../library/sys.rst:927 ../../library/sys.rst:1809
 msgid ""
-"``\"normal\"``: Only imports explicitly marked with the ``lazy`` keyword are "
-"lazy"
+"``\"normal\"``: Respect :keyword:`lazy` and :attr:`module.__lazy_modules__`. "
+"This is the default mode."
 msgstr ""
 
-#: ../../library/sys.rst:929
-msgid "``\"all\"``: All top-level imports are potentially lazy"
+#: ../../library/sys.rst:929 ../../library/sys.rst:1811
+msgid "``\"all\"``: Make all eligible module-scope imports potentially lazy."
 msgstr ""
 
 #: ../../library/sys.rst:931 ../../library/sys.rst:1515
-msgid "See also :func:`set_lazy_imports` and :pep:`810`."
+msgid "See also :func:`set_lazy_imports` and :ref:`lazy-imports`."
 msgstr ""
 
 #: ../../library/sys.rst:938
@@ -1946,7 +1946,7 @@ msgstr ""
 msgid "See :pep:`525` for more details."
 msgstr "Veja :pep:`525` para mais detalhes."
 
-#: ../../library/sys.rst:1160 ../../library/sys.rst:2060
+#: ../../library/sys.rst:1160 ../../library/sys.rst:2069
 msgid ""
 "This function has been added on a provisional basis (see :pep:`411` for "
 "details.)"
@@ -1961,7 +1961,7 @@ msgstr ""
 "Obtém a profundidade de rastreamento da origem da corrotina atual, conforme "
 "definido por :func:`set_coroutine_origin_tracking_depth`."
 
-#: ../../library/sys.rst:1172 ../../library/sys.rst:2081
+#: ../../library/sys.rst:1172 ../../library/sys.rst:2090
 msgid ""
 "This function has been added on a provisional basis (see :pep:`411` for "
 "details.)  Use it only for debugging purposes."
@@ -3027,86 +3027,98 @@ msgstr ""
 
 #: ../../library/sys.rst:1806
 msgid ""
-"Sets the global lazy imports mode. The *mode* parameter must be one of the "
-"following strings:"
-msgstr ""
-
-#: ../../library/sys.rst:1811
-msgid "``\"all\"``: All top-level imports become potentially lazy"
+"Set the lazy import mode for the current interpreter. The *mode* parameter "
+"must be one of these strings:"
 msgstr ""
 
 #: ../../library/sys.rst:1813
+msgid ""
+"The :ref:`lazy import restrictions <lazy-imports>` also apply in ``\"all\"`` "
+"mode. A mode change applies to subsequent import statements. It does not "
+"resolve lazy import proxies from earlier statements."
+msgstr ""
+
+#: ../../library/sys.rst:1817
 msgid ""
 "This function is intended for advanced users who need to control lazy "
 "imports across their entire application. Library developers should generally "
 "not use this function as it affects the runtime execution of applications."
 msgstr ""
 
-#: ../../library/sys.rst:1818
+#: ../../library/sys.rst:1822
 msgid ""
 "In addition to the mode, lazy imports can be controlled via the filter "
 "provided by :func:`set_lazy_imports_filter`."
 msgstr ""
 
-#: ../../library/sys.rst:1821
-msgid "See also :func:`get_lazy_imports` and :pep:`810`."
+#: ../../library/sys.rst:1825
+msgid "See also :func:`get_lazy_imports` and :ref:`lazy-imports`."
 msgstr ""
 
-#: ../../library/sys.rst:1828
+#: ../../library/sys.rst:1832
 msgid ""
 "Sets the lazy imports filter callback. The *filter* parameter must be a "
 "callable or ``None`` to clear the filter."
 msgstr ""
 
-#: ../../library/sys.rst:1831
+#: ../../library/sys.rst:1835
 msgid ""
 "The filter function is called for every potentially lazy import to determine "
 "whether it should actually be lazy. It should have the following signature::"
 msgstr ""
 
-#: ../../library/sys.rst:1835
+#: ../../library/sys.rst:1839
 msgid ""
-"def filter(importing_module: str, imported_module: str,\n"
+"def filter(importing_module: str | None, imported_module: str,\n"
 "           fromlist: tuple[str, ...] | None) -> bool"
 msgstr ""
 
-#: ../../library/sys.rst:1838
+#: ../../library/sys.rst:1842
 msgid "The function is called with three positional arguments:"
 msgstr ""
 
-#: ../../library/sys.rst:1840
-msgid "*importing_module* is the name of the module doing the import"
+#: ../../library/sys.rst:1844
+msgid ""
+"*importing_module* is the name of the module that executes the import, or "
+"``None`` if its globals do not contain ``__name__``"
 msgstr ""
 
-#: ../../library/sys.rst:1841
+#: ../../library/sys.rst:1846
 msgid ""
 "*imported_module* is the resolved name of the module being imported (for "
 "example, ``lazy from .spam import eggs`` passes ``package.spam``)"
 msgstr ""
 
-#: ../../library/sys.rst:1844
+#: ../../library/sys.rst:1849
 msgid ""
 "*fromlist* is the tuple of names being imported (for ``from ... import`` "
 "statements), or ``None`` for regular imports"
 msgstr ""
 
-#: ../../library/sys.rst:1847
+#: ../../library/sys.rst:1852
 msgid ""
 "The filter should return ``True`` to allow the import to be lazy, or "
 "``False`` to force an eager import."
 msgstr ""
 
-#: ../../library/sys.rst:1850
+#: ../../library/sys.rst:1855
+msgid ""
+"The filter runs when the import statement executes, before proxy creation. "
+"If the filter raises an exception, the exception propagates from that "
+"statement. The filter cannot make an otherwise eager import lazy."
+msgstr ""
+
+#: ../../library/sys.rst:1859
 msgid ""
 "This is an advanced feature intended for specialized users who need fine-"
 "grained control over lazy import behavior."
 msgstr ""
 
-#: ../../library/sys.rst:1853
-msgid "See also :func:`get_lazy_imports_filter` and :pep:`810`."
+#: ../../library/sys.rst:1862
+msgid "See also :func:`get_lazy_imports_filter` and :ref:`lazy-imports`."
 msgstr ""
 
-#: ../../library/sys.rst:1864
+#: ../../library/sys.rst:1873
 msgid ""
 "Set the system's profile function, which allows you to implement a Python "
 "source code profiler in Python.  See chapter :ref:`profile` for more "
@@ -3133,7 +3145,7 @@ msgstr ""
 "então ele pode simplesmente retornar ``None``. Um erro na função de perfil "
 "fará com que sua própria definição seja removida."
 
-#: ../../library/sys.rst:1876
+#: ../../library/sys.rst:1885
 msgid ""
 "The same tracing mechanism is used for :func:`!setprofile` "
 "as :func:`settrace`. To trace calls with :func:`!setprofile` inside a "
@@ -3144,7 +3156,7 @@ msgstr ""
 "de uma função de rastreamento (por exemplo, em um ponto de interrupção do "
 "depurador), consulte :func:`call_tracing`."
 
-#: ../../library/sys.rst:1880
+#: ../../library/sys.rst:1889
 msgid ""
 "Profile functions should have three arguments: *frame*, *event*, and *arg*. "
 "*frame* is the current stack frame.  *event* is a string: ``'call'``, "
@@ -3156,15 +3168,15 @@ msgstr ""
 "``'return'``, ``'c_call'``, ``'c_return'`` ou ``'c_exception'``. *arg* "
 "depende do tipo de evento."
 
-#: ../../library/sys.rst:1885 ../../library/sys.rst:1972
+#: ../../library/sys.rst:1894 ../../library/sys.rst:1981
 msgid "The events have the following meaning:"
 msgstr "Os eventos têm o seguinte significado:"
 
-#: ../../library/sys.rst:1887 ../../library/sys.rst:1974
+#: ../../library/sys.rst:1896 ../../library/sys.rst:1983
 msgid "``'call'``"
 msgstr "``'call'``"
 
-#: ../../library/sys.rst:1888
+#: ../../library/sys.rst:1897
 msgid ""
 "A function is called (or some other code block entered).  The profile "
 "function is called; *arg* is ``None``."
@@ -3172,11 +3184,11 @@ msgstr ""
 "Uma função é chamada (ou algum outro bloco de código é inserido). A função "
 "de perfil é chamada; *arg* é ``None``."
 
-#: ../../library/sys.rst:1891 ../../library/sys.rst:1989
+#: ../../library/sys.rst:1900 ../../library/sys.rst:1998
 msgid "``'return'``"
 msgstr "``'return'``"
 
-#: ../../library/sys.rst:1892
+#: ../../library/sys.rst:1901
 msgid ""
 "A function (or other code block) is about to return.  The profile function "
 "is called; *arg* is the value that will be returned, or ``None`` if the "
@@ -3186,11 +3198,11 @@ msgstr ""
 "perfilação é chamada; *arg* é o valor que será retornado, ou ``None`` se o "
 "evento for causado por uma exceção sendo levantada."
 
-#: ../../library/sys.rst:1896
+#: ../../library/sys.rst:1905
 msgid "``'c_call'``"
 msgstr "``'c_call'``"
 
-#: ../../library/sys.rst:1897
+#: ../../library/sys.rst:1906
 msgid ""
 "A C function is about to be called.  This may be an extension function or a "
 "built-in.  *arg* is the C function object."
@@ -3198,23 +3210,23 @@ msgstr ""
 "Uma função C está prestes a ser chamada. Pode ser uma função de extensão ou "
 "uma embutida. *arg* é o objeto da função C."
 
-#: ../../library/sys.rst:1900
+#: ../../library/sys.rst:1909
 msgid "``'c_return'``"
 msgstr "``'c_return'``"
 
-#: ../../library/sys.rst:1901
+#: ../../library/sys.rst:1910
 msgid "A C function has returned. *arg* is the C function object."
 msgstr "Uma função C foi retornada. *arg* é o objeto da função C."
 
-#: ../../library/sys.rst:1903
+#: ../../library/sys.rst:1912
 msgid "``'c_exception'``"
 msgstr "``'c_exception'``"
 
-#: ../../library/sys.rst:1904
+#: ../../library/sys.rst:1913
 msgid "A C function has raised an exception.  *arg* is the C function object."
 msgstr "Uma função C levantou uma exceção. *arg* é o objeto da função C."
 
-#: ../../library/sys.rst:1906
+#: ../../library/sys.rst:1915
 msgid ""
 "Raises an :ref:`auditing event <auditing>` ``sys.setprofile`` with no "
 "arguments."
@@ -3222,7 +3234,7 @@ msgstr ""
 "Levanta um :ref:`evento de auditoria <auditing>` ``sys.setprofile`` sem "
 "argumentos."
 
-#: ../../library/sys.rst:1911
+#: ../../library/sys.rst:1920
 msgid ""
 "Set the maximum depth of the Python interpreter stack to *limit*.  This "
 "limit prevents infinite recursion from causing an overflow of the C stack "
@@ -3232,7 +3244,7 @@ msgstr ""
 "Esse limite impede que a recursão infinita cause um estouro da pilha C e "
 "trave o Python."
 
-#: ../../library/sys.rst:1915
+#: ../../library/sys.rst:1924
 msgid ""
 "The highest possible limit is platform-dependent.  A user may need to set "
 "the limit higher when they have a program that requires deep recursion and a "
@@ -3244,7 +3256,7 @@ msgstr ""
 "profunda e uma plataforma que dê suporte a um limite mais alto. Isso deve "
 "ser feito com cuidado, porque um limite muito alto pode levar a uma falha."
 
-#: ../../library/sys.rst:1920
+#: ../../library/sys.rst:1929
 msgid ""
 "If the new limit is too low at the current recursion depth, "
 "a :exc:`RecursionError` exception is raised."
@@ -3252,7 +3264,7 @@ msgstr ""
 "Se o novo limite for muito baixo na profundidade de recursão atual, uma "
 "exceção :exc:`RecursionError` será levantada."
 
-#: ../../library/sys.rst:1923
+#: ../../library/sys.rst:1932
 msgid ""
 "A :exc:`RecursionError` exception is now raised if the new limit is too low "
 "at the current recursion depth."
@@ -3260,7 +3272,7 @@ msgstr ""
 "Uma exceção :exc:`RecursionError` agora é levantada se o novo limite for "
 "muito baixo na profundidade de recursão atual."
 
-#: ../../library/sys.rst:1930
+#: ../../library/sys.rst:1939
 msgid ""
 "Set the interpreter's thread switch interval (in seconds).  This floating-"
 "point value determines the ideal duration of the \"timeslices\" allocated to "
@@ -3278,7 +3290,7 @@ msgstr ""
 "final do intervalo é uma decisão do sistema operacional. O interpretador não "
 "tem seu próprio escalonador."
 
-#: ../../library/sys.rst:1947
+#: ../../library/sys.rst:1956
 msgid ""
 "Set the system's trace function, which allows you to implement a Python "
 "source code debugger in Python.  The function is thread-specific; for a "
@@ -3292,7 +3304,7 @@ msgstr ""
 "trace usando :func:`settrace` para cada thread que está sendo depurada ou "
 "usar :func:`threading.settrace`."
 
-#: ../../library/sys.rst:1952
+#: ../../library/sys.rst:1961
 msgid ""
 "Trace functions should have three arguments: *frame*, *event*, and *arg*. "
 "*frame* is the :ref:`current stack frame <frame-objects>`. *event* is a "
@@ -3304,7 +3316,7 @@ msgstr ""
 "uma string: ``'call'``, ``'line'``, ``'return'``, ``'exception'`` ou "
 "``'opcode'``. *arg* depende do tipo de evento."
 
-#: ../../library/sys.rst:1957
+#: ../../library/sys.rst:1966
 msgid ""
 "The trace function is invoked (with *event* set to ``'call'``) whenever a "
 "new local scope is entered; it should return a reference to a local trace "
@@ -3316,7 +3328,7 @@ msgstr ""
 "a uma função de rastreamento local a ser usada para o novo escopo, ou "
 "``None`` se o escopo não deve ser rastreado."
 
-#: ../../library/sys.rst:1962
+#: ../../library/sys.rst:1971
 msgid ""
 "The local trace function should return a reference to itself, or to another "
 "function which would then be used as the local trace function for the scope."
@@ -3325,7 +3337,7 @@ msgstr ""
 "outra função que seria então usada como a função de rastreamento local para "
 "o escopo."
 
-#: ../../library/sys.rst:1965
+#: ../../library/sys.rst:1974
 msgid ""
 "If there is any error occurred in the trace function, it will be unset, just "
 "like ``settrace(None)`` is called."
@@ -3333,7 +3345,7 @@ msgstr ""
 "Se ocorrer algum erro na função de rastreamento, ela será desativada, assim "
 "como ``settrace(None)`` é chamado."
 
-#: ../../library/sys.rst:1969
+#: ../../library/sys.rst:1978
 msgid ""
 "Tracing is disabled while calling the trace function (e.g. a function set "
 "by :func:`!settrace`). For recursive tracing see :func:`call_tracing`."
@@ -3342,7 +3354,7 @@ msgstr ""
 "exemplo, uma função definida por :func:`!settrace`). Para rastreamento "
 "recursivo, veja :func:`call_tracing`."
 
-#: ../../library/sys.rst:1975
+#: ../../library/sys.rst:1984
 msgid ""
 "A function is called (or some other code block entered).  The global trace "
 "function is called; *arg* is ``None``; the return value specifies the local "
@@ -3352,11 +3364,11 @@ msgstr ""
 "de rastreamento global é chamada; *arg* é ``None``; o valor de retorno "
 "especifica a função de rastreamento local."
 
-#: ../../library/sys.rst:1979
+#: ../../library/sys.rst:1988
 msgid "``'line'``"
 msgstr "``'line'``"
 
-#: ../../library/sys.rst:1980
+#: ../../library/sys.rst:1989
 msgid ""
 "The interpreter is about to execute a new line of code or re-execute the "
 "condition of a loop.  The local trace function is called; *arg* is ``None``; "
@@ -3367,7 +3379,7 @@ msgid ""
 "<frame-objects>`."
 msgstr ""
 
-#: ../../library/sys.rst:1990
+#: ../../library/sys.rst:1999
 msgid ""
 "A function (or other code block) is about to return.  The local trace "
 "function is called; *arg* is the value that will be returned, or ``None`` if "
@@ -3379,11 +3391,11 @@ msgstr ""
 "``None`` se o evento for causado por uma exceção sendo levantada. O valor de "
 "retorno da função de rastreamento é ignorado."
 
-#: ../../library/sys.rst:1995
+#: ../../library/sys.rst:2004
 msgid "``'exception'``"
 msgstr "``'exception'``"
 
-#: ../../library/sys.rst:1996
+#: ../../library/sys.rst:2005
 msgid ""
 "An exception has occurred.  The local trace function is called; *arg* is a "
 "tuple ``(exception, value, traceback)``; the return value specifies the new "
@@ -3393,11 +3405,11 @@ msgstr ""
 "tupla ``(exception, value, traceback)``; o valor de retorno especifica a "
 "nova função de rastreamento local."
 
-#: ../../library/sys.rst:2000
+#: ../../library/sys.rst:2009
 msgid "``'opcode'``"
 msgstr "``'opcode'``"
 
-#: ../../library/sys.rst:2001
+#: ../../library/sys.rst:2010
 msgid ""
 "The interpreter is about to execute a new opcode (see :mod:`dis` for opcode "
 "details).  The local trace function is called; *arg* is ``None``; the return "
@@ -3413,7 +3425,7 @@ msgstr ""
 "explicitamente solicitados definindo :attr:`~frame.f_trace_opcodes` "
 "como :const:`True` no :ref:`quadro <frame-objects>`."
 
-#: ../../library/sys.rst:2008
+#: ../../library/sys.rst:2017
 msgid ""
 "Note that as an exception is propagated down the chain of callers, an "
 "``'exception'`` event is generated at each level."
@@ -3421,7 +3433,7 @@ msgstr ""
 "Observe que, à medida que uma exceção é propagada pela cadeia de chamadores, "
 "um evento ``'exception'`` é gerado em cada nível."
 
-#: ../../library/sys.rst:2011
+#: ../../library/sys.rst:2020
 msgid ""
 "For more fine-grained usage, it's possible to set a trace function by "
 "assigning ``frame.f_trace = tracefunc`` explicitly, rather than relying on "
@@ -3446,13 +3458,13 @@ msgstr ""
 "simplesmente retorna ``None`` para se desabilitar imediatamente em cada "
 "quadro)."
 
-#: ../../library/sys.rst:2022
+#: ../../library/sys.rst:2031
 msgid "For more information on code and frame objects, refer to :ref:`types`."
 msgstr ""
 "Para mais informações sobre objetos de código e quadro, "
 "consulte :ref:`types`."
 
-#: ../../library/sys.rst:2024
+#: ../../library/sys.rst:2033
 msgid ""
 "Raises an :ref:`auditing event <auditing>` ``sys.settrace`` with no "
 "arguments."
@@ -3460,7 +3472,7 @@ msgstr ""
 "Levanta um :ref:`evento de auditoria <auditing>` ``sys.settrace`` sem "
 "argumentos."
 
-#: ../../library/sys.rst:2028
+#: ../../library/sys.rst:2037
 msgid ""
 "The :func:`settrace` function is intended only for implementing debuggers, "
 "profilers, coverage tools and the like.  Its behavior is part of the "
@@ -3472,7 +3484,7 @@ msgstr ""
 "parte da plataforma de implementação, e não da definição da linguagem e, "
 "portanto, pode não estar disponível em todas as implementações do Python."
 
-#: ../../library/sys.rst:2035
+#: ../../library/sys.rst:2044
 msgid ""
 "``'opcode'`` event type added; :attr:`~frame.f_trace_lines` "
 "and :attr:`~frame.f_trace_opcodes` attributes added to frames"
@@ -3481,7 +3493,7 @@ msgstr ""
 "atributos :attr:`~frame.f_trace_lines` e :attr:`~frame.f_trace_opcodes` "
 "adicionados a quadros"
 
-#: ../../library/sys.rst:2040
+#: ../../library/sys.rst:2049
 msgid ""
 "Accepts two optional keyword arguments which are callables that accept "
 "an :term:`asynchronous generator iterator` as an argument. The *firstiter* "
@@ -3495,7 +3507,7 @@ msgstr ""
 "primeira vez. O *finalizer* será chamado quando um gerador assíncrono "
 "estiver prestes a ser coletado como lixo."
 
-#: ../../library/sys.rst:2046
+#: ../../library/sys.rst:2055
 msgid ""
 "Raises an :ref:`auditing event <auditing>` "
 "``sys.set_asyncgen_hooks_firstiter`` with no arguments."
@@ -3503,7 +3515,7 @@ msgstr ""
 "Levanta um :ref:`evento de auditoria <auditing>` "
 "``sys.set_asyncgen_hooks_firstiter`` sem argumentos."
 
-#: ../../library/sys.rst:2048
+#: ../../library/sys.rst:2057
 msgid ""
 "Raises an :ref:`auditing event <auditing>` "
 "``sys.set_asyncgen_hooks_finalizer`` with no arguments."
@@ -3511,7 +3523,7 @@ msgstr ""
 "Levanta um :ref:`evento de auditoria <auditing>` "
 "``sys.set_asyncgen_hooks_finalizer`` sem argumentos."
 
-#: ../../library/sys.rst:2050
+#: ../../library/sys.rst:2059
 msgid ""
 "Two auditing events are raised because the underlying API consists of two "
 "calls, each of which must raise its own event."
@@ -3519,7 +3531,7 @@ msgstr ""
 "Dois eventos de auditoria são gerados porque a API subjacente consiste em "
 "duas chamadas, cada uma das quais deve levantar seu próprio evento."
 
-#: ../../library/sys.rst:2053
+#: ../../library/sys.rst:2062
 msgid ""
 "See :pep:`525` for more details, and for a reference example of a "
 "*finalizer* method see the implementation of "
@@ -3527,7 +3539,7 @@ msgid ""
 "base_events.py`"
 msgstr ""
 
-#: ../../library/sys.rst:2065
+#: ../../library/sys.rst:2074
 msgid ""
 "Allows enabling or disabling coroutine origin tracking. When enabled, the "
 "``cr_origin`` attribute on coroutine objects will contain a tuple of "
@@ -3541,7 +3553,7 @@ msgstr ""
 "descrevendo o traceback onde o objeto corrotina foi criado, com a chamada "
 "mais recente primeiro. Quando desabilitado, ``cr_origin`` será ``None``."
 
-#: ../../library/sys.rst:2072
+#: ../../library/sys.rst:2081
 msgid ""
 "To enable, pass a *depth* value greater than zero; this sets the number of "
 "frames whose information will be captured. To disable, set *depth* to zero."
@@ -3550,11 +3562,11 @@ msgstr ""
 "de quadros cujas informações serão capturadas. Para desabilitar, defina "
 "*depth* para zero."
 
-#: ../../library/sys.rst:2076
+#: ../../library/sys.rst:2085
 msgid "This setting is thread-specific."
 msgstr "Esta configuração é específica do thread."
 
-#: ../../library/sys.rst:2086
+#: ../../library/sys.rst:2095
 msgid ""
 "Activate the stack profiler trampoline *backend*. The only supported backend "
 "is ``\"perf\"``."
@@ -3562,33 +3574,33 @@ msgstr ""
 "Ativa o trampolim do perfilador de pilha *backend*. O único backend "
 "suportado é ``\"perf\"``."
 
-#: ../../library/sys.rst:2089
+#: ../../library/sys.rst:2098
 msgid "Stack trampolines cannot be activated if the JIT is active."
 msgstr ""
 "Os trampolins empilháveis não podem ser ativados se o JIT estiver ativo."
 
-#: ../../library/sys.rst:2097
+#: ../../library/sys.rst:2106
 msgid ":ref:`perf_profiling`"
 msgstr ":ref:`perf_profiling`"
 
-#: ../../library/sys.rst:2098
+#: ../../library/sys.rst:2107
 msgid "https://perf.wiki.kernel.org"
 msgstr "https://perf.wiki.kernel.org"
 
-#: ../../library/sys.rst:2102
+#: ../../library/sys.rst:2111
 msgid "Deactivate the current stack profiler trampoline backend."
 msgstr "Desativa o backend trampolim do perfilador de pilha atual."
 
-#: ../../library/sys.rst:2104
+#: ../../library/sys.rst:2113
 msgid "If no stack profiler is activated, this function has no effect."
 msgstr ""
 "Se nenhum perfilador de pilha estiver ativado, esta função não terá efeito."
 
-#: ../../library/sys.rst:2112
+#: ../../library/sys.rst:2121
 msgid "Return ``True`` if a stack profiler trampoline is active."
 msgstr "Retorna ``True`` se um trampolim de perfilador de pilha estiver ativo."
 
-#: ../../library/sys.rst:2121
+#: ../../library/sys.rst:2130
 msgid ""
 "Executes *script*, a file containing Python code in the remote process with "
 "the given *pid*."
@@ -3596,7 +3608,7 @@ msgstr ""
 "Executa *script*, um arquivo contendo código Python no processo remoto com o "
 "*pid* fornecido."
 
-#: ../../library/sys.rst:2124
+#: ../../library/sys.rst:2133
 msgid ""
 "This function returns immediately, and the code will be executed by the "
 "target process's main thread at the next available opportunity, similarly to "
@@ -3612,7 +3624,7 @@ msgstr ""
 "arquivo ainda exista sempre que o processo remoto tentar lê-lo e que ele não "
 "tenha sido sobrescrito."
 
-#: ../../library/sys.rst:2131
+#: ../../library/sys.rst:2140
 msgid ""
 "The remote process must be running a CPython interpreter of the same major "
 "and minor version as the local process. If either the local or remote "
@@ -3624,13 +3636,13 @@ msgstr ""
 "ou remoto for de pré-lançamento (alfa, beta ou candidato a lançamento), os "
 "interpretadores local e remoto devem ser exatamente da mesma versão."
 
-#: ../../library/sys.rst:2136
+#: ../../library/sys.rst:2145
 msgid ""
 "See :ref:`remote-debugging` for more information about the remote debugging "
 "mechanism."
 msgstr ""
 
-#: ../../library/sys.rst:2139 ../../library/sys.rst:2141
+#: ../../library/sys.rst:2148 ../../library/sys.rst:2150
 msgid ""
 "When the code is executed in the remote process, an :ref:`auditing event "
 "<auditing>` ``sys.remote_exec`` is raised with the *pid* and the path to the "
@@ -3642,7 +3654,7 @@ msgstr ""
 "arquivo de script. Este evento é levantado no processo que "
 "chamou :func:`sys.remote_exec`."
 
-#: ../../library/sys.rst:2146 ../../library/sys.rst:2148
+#: ../../library/sys.rst:2155 ../../library/sys.rst:2157
 msgid ""
 "When the script is executed in the remote process, an :ref:`auditing event "
 "<auditing>` ``cpython.remote_debugger_script`` is raised with the path in "
@@ -3654,11 +3666,11 @@ msgstr ""
 "processo remoto. Este evento é levantado no processo remoto, não naquele que "
 "chamou :func:`sys.remote_exec`."
 
-#: ../../library/sys.rst:2156
+#: ../../library/sys.rst:2165
 msgid "See :pep:`768` for more details."
 msgstr ""
 
-#: ../../library/sys.rst:2162
+#: ../../library/sys.rst:2171
 msgid ""
 "Changes the :term:`filesystem encoding and error handler` to 'mbcs' and "
 "'replace' respectively, for consistency with versions of Python prior to 3.6."
@@ -3667,7 +3679,7 @@ msgstr ""
 "'replace' e 'mbcs' respectivamente, para consistência com versões do Python "
 "anteriores à 3.6."
 
-#: ../../library/sys.rst:2166
+#: ../../library/sys.rst:2175
 msgid ""
 "This is equivalent to defining the :envvar:`PYTHONLEGACYWINDOWSFSENCODING` "
 "environment variable before launching Python."
@@ -3675,7 +3687,7 @@ msgstr ""
 "Isso é equivalente a definir a variável de "
 "ambiente :envvar:`PYTHONLEGACYWINDOWSFSENCODING` antes de iniciar o Python."
 
-#: ../../library/sys.rst:2169
+#: ../../library/sys.rst:2178
 msgid ""
 "See also :func:`sys.getfilesystemencoding` "
 "and :func:`sys.getfilesystemencodeerrors`."
@@ -3683,7 +3695,7 @@ msgstr ""
 "Veja também :func:`sys.getfilesystemencoding` "
 "e :func:`sys.getfilesystemencodeerrors`."
 
-#: ../../library/sys.rst:2175
+#: ../../library/sys.rst:2184
 msgid ""
 "Changing the filesystem encoding after Python startup is risky because the "
 "old fsencoding or paths encoded by the old fsencoding may be cached "
@@ -3694,15 +3706,15 @@ msgstr ""
 "fsencoding antigo podem estar armazenados em cache em algum lugar. "
 "Use :envvar:`PYTHONLEGACYWINDOWSFSENCODING` em vez disso."
 
-#: ../../library/sys.rst:2179
+#: ../../library/sys.rst:2188
 msgid "See :pep:`529` for more details."
 msgstr "Veja :pep:`529` para mais detalhes."
 
-#: ../../library/sys.rst:2182
+#: ../../library/sys.rst:2191
 msgid "Use :envvar:`PYTHONLEGACYWINDOWSFSENCODING` instead."
 msgstr "Use :envvar:`PYTHONLEGACYWINDOWSFSENCODING`."
 
-#: ../../library/sys.rst:2189
+#: ../../library/sys.rst:2198
 msgid ""
 ":term:`File objects <file object>` used by the interpreter for standard "
 "input, output and errors:"
@@ -3710,7 +3722,7 @@ msgstr ""
 ":term:`Objetos arquivo <file object>` usados pelo interpretador para entrada "
 "padrão, saída e erros:"
 
-#: ../../library/sys.rst:2192
+#: ../../library/sys.rst:2201
 msgid ""
 "``stdin`` is used for all interactive input (including calls "
 "to :func:`input`);"
@@ -3718,7 +3730,7 @@ msgstr ""
 "``stdin`` é usado para todas as entradas interativas (incluindo chamadas "
 "para :func:`input`);"
 
-#: ../../library/sys.rst:2194
+#: ../../library/sys.rst:2203
 msgid ""
 "``stdout`` is used for the output of :func:`print` and :term:`expression` "
 "statements and for the prompts of :func:`input`;"
@@ -3726,13 +3738,13 @@ msgstr ""
 "``stdout`` é usado para a saída das instruções :func:`print` "
 "e :term:`expressões <expressão>` e para os prompts de :func:`input`;"
 
-#: ../../library/sys.rst:2196
+#: ../../library/sys.rst:2205
 msgid "The interpreter's own prompts and its error messages go to ``stderr``."
 msgstr ""
 "Os prompts do próprio interpretador e suas mensagens de erro vão para "
 "``stderr``."
 
-#: ../../library/sys.rst:2198
+#: ../../library/sys.rst:2207
 msgid ""
 "These streams are regular :term:`text files <text file>` like those returned "
 "by the :func:`open` function.  Their parameters are chosen as follows:"
@@ -3741,14 +3753,14 @@ msgstr ""
 "retornados pela função :func:`open`. Seus parâmetros são escolhidos da "
 "seguinte forma:"
 
-#: ../../library/sys.rst:2202
+#: ../../library/sys.rst:2211
 msgid ""
 "The encoding and error handling are initialized "
 "from :c:member:`PyConfig.stdio_encoding` "
 "and :c:member:`PyConfig.stdio_errors`."
 msgstr ""
 
-#: ../../library/sys.rst:2205
+#: ../../library/sys.rst:2214
 msgid ""
 "On Windows, UTF-8 is used for the console device.  Non-character devices "
 "such as disk files and pipes use the system locale encoding (i.e. the ANSI "
@@ -3767,7 +3779,7 @@ msgstr ""
 "a :term:`codificação da localidade` do sistema se o processo não for "
 "inicialmente anexado a um console."
 
-#: ../../library/sys.rst:2214
+#: ../../library/sys.rst:2223
 msgid ""
 "The special behaviour of the console can be overridden by setting the "
 "environment variable PYTHONLEGACYWINDOWSSTDIO before starting Python. In "
@@ -3778,7 +3790,7 @@ msgstr ""
 "Nesse caso, as páginas de código do console são usadas como para qualquer "
 "outro dispositivo de caractere."
 
-#: ../../library/sys.rst:2219
+#: ../../library/sys.rst:2228
 msgid ""
 "Under all platforms, you can override the character encoding by setting "
 "the :envvar:`PYTHONIOENCODING` environment variable before starting Python "
@@ -3794,7 +3806,7 @@ msgstr ""
 "Windows, isso só se aplica quando :envvar:`PYTHONLEGACYWINDOWSSTDIO` também "
 "está definido."
 
-#: ../../library/sys.rst:2226
+#: ../../library/sys.rst:2235
 msgid ""
 "When interactive, the ``stdout`` stream is line-buffered. Otherwise, it is "
 "block-buffered like regular text files.  The ``stderr`` stream is line-"
@@ -3809,14 +3821,14 @@ msgstr ""
 "comando :option:`-u` ou definindo a variável de "
 "ambiente :envvar:`PYTHONUNBUFFERED`."
 
-#: ../../library/sys.rst:2232
+#: ../../library/sys.rst:2241
 msgid ""
 "Non-interactive ``stderr`` is now line-buffered instead of fully buffered."
 msgstr ""
 "``stderr`` não interativo agora é armazenado em buffer de linha em vez de "
 "totalmente armazenado em buffer."
 
-#: ../../library/sys.rst:2238
+#: ../../library/sys.rst:2247
 msgid ""
 "To write or read binary data from/to the standard streams, use the "
 "underlying binary :data:`~io.TextIOBase.buffer` object.  For example, to "
@@ -3826,7 +3838,7 @@ msgstr ""
 "binário subjacente :data:`~io.TextIOBase.buffer`. Por exemplo, para escrever "
 "bytes em :data:`stdout`, use ``sys.stdout.buffer.write(b'abc')``."
 
-#: ../../library/sys.rst:2242
+#: ../../library/sys.rst:2251
 msgid ""
 "However, if you are writing a library (and do not control in which context "
 "its code will be executed), be aware that the standard streams may be "
@@ -3839,7 +3851,7 @@ msgstr ""
 "como :class:`io.StringIO`, que não oferecem suporte ao atributo :attr:`!"
 "buffer`."
 
-#: ../../library/sys.rst:2252
+#: ../../library/sys.rst:2261
 msgid ""
 "These objects contain the original values of ``stdin``, ``stderr`` and "
 "``stdout`` at the start of the program.  They are used during finalization, "
@@ -3851,7 +3863,7 @@ msgstr ""
 "podem ser úteis para imprimir no fluxo padrão real, não importa se o objeto "
 "``sys.std*`` foi redirecionado."
 
-#: ../../library/sys.rst:2257
+#: ../../library/sys.rst:2266
 msgid ""
 "It can also be used to restore the actual files to known working file "
 "objects in case they have been overwritten with a broken object.  However, "
@@ -3864,7 +3876,7 @@ msgstr ""
 "explicitamente o fluxo anterior antes de substituí-lo e restaurar o objeto "
 "salvo."
 
-#: ../../library/sys.rst:2263
+#: ../../library/sys.rst:2272
 msgid ""
 "Under some conditions ``stdin``, ``stdout`` and ``stderr`` as well as the "
 "original values ``__stdin__``, ``__stdout__`` and ``__stderr__`` can be "
@@ -3877,13 +3889,13 @@ msgstr ""
 "estão conectados a um console e aplicativos Python iniciados "
 "com :program:`pythonw`."
 
-#: ../../library/sys.rst:2271
+#: ../../library/sys.rst:2280
 msgid ""
 "A frozenset of strings containing the names of standard library modules."
 msgstr ""
 "Um frozenset de strings contendo os nomes dos módulos da biblioteca padrão."
 
-#: ../../library/sys.rst:2273
+#: ../../library/sys.rst:2282
 msgid ""
 "It is the same on all platforms. Modules which are not available on some "
 "platforms and modules disabled at Python build are also listed. All module "
@@ -3895,7 +3907,7 @@ msgstr ""
 "são listados. Todos os tipos de módulos são listados: Python puro, módulos "
 "embutidos, congelados e de extensão. Módulos de teste são excluídos."
 
-#: ../../library/sys.rst:2278
+#: ../../library/sys.rst:2287
 msgid ""
 "For packages, only the main package is listed: sub-packages and sub-modules "
 "are not listed. For example, the ``email`` package is listed, but the "
@@ -3906,30 +3918,30 @@ msgstr ""
 "não são listados. Por exemplo, o pacote ``email`` é listado, mas o subpacote "
 "``email.mime`` e o submódulo ``email.message`` não são listados."
 
-#: ../../library/sys.rst:2283
+#: ../../library/sys.rst:2292
 msgid "See also the :data:`sys.builtin_module_names` list."
 msgstr "Veja também a lista de :data:`sys.builtin_module_names`."
 
-#: ../../library/sys.rst:2290
+#: ../../library/sys.rst:2299
 msgid ""
 "A :term:`named tuple` holding information about the thread implementation."
 msgstr ""
 "Uma :term:`tupla nomeada` contendo informações sobre a implementação de "
 "threads."
 
-#: ../../library/sys.rst:2295
+#: ../../library/sys.rst:2304
 msgid "The name of the thread implementation:"
 msgstr "O nome da implementação da thread:"
 
-#: ../../library/sys.rst:2297
+#: ../../library/sys.rst:2306
 msgid "``\"nt\"``: Windows threads"
 msgstr "``\"nt\"``: Threads do Windows"
 
-#: ../../library/sys.rst:2298
+#: ../../library/sys.rst:2307
 msgid "``\"pthread\"``: POSIX threads"
 msgstr "``\"pthread\"``: Threads do POSIX"
 
-#: ../../library/sys.rst:2299
+#: ../../library/sys.rst:2308
 msgid ""
 "``\"pthread-stubs\"``: stub POSIX threads (on WebAssembly platforms without "
 "threading support)"
@@ -3937,35 +3949,35 @@ msgstr ""
 "``\"pthread-stubs\"``: stubs de threads POSIX (em plataformas WebAssembly "
 "que não implementam threads)."
 
-#: ../../library/sys.rst:2301
+#: ../../library/sys.rst:2310
 msgid "``\"solaris\"``: Solaris threads"
 msgstr "``\"solaris\"``: Threads do Solaris"
 
-#: ../../library/sys.rst:2305
+#: ../../library/sys.rst:2314
 msgid "The name of the lock implementation:"
 msgstr "O nome da implementação de trava."
 
-#: ../../library/sys.rst:2307
+#: ../../library/sys.rst:2316
 msgid "``\"semaphore\"``: a lock uses a semaphore (Python 3.14 and older)"
 msgstr ""
 
-#: ../../library/sys.rst:2308
+#: ../../library/sys.rst:2317
 msgid ""
 "``\"mutex+cond\"``: a lock uses a mutex and a condition variable (Python "
 "3.14 and older)"
 msgstr ""
 
-#: ../../library/sys.rst:2309
+#: ../../library/sys.rst:2318
 msgid ""
 "``\"pymutex\"``: a lock uses the :c:type:`PyMutex` implementation (Python "
 "3.15 and newer)"
 msgstr ""
 
-#: ../../library/sys.rst:2310
+#: ../../library/sys.rst:2319
 msgid "``None`` if this information is unknown"
 msgstr "``None`` se essa informação for desconhecida"
 
-#: ../../library/sys.rst:2314
+#: ../../library/sys.rst:2323
 msgid ""
 "The name and version of the thread library. It is a string, or ``None`` if "
 "this information is unknown."
@@ -3973,7 +3985,7 @@ msgstr ""
 "O nome e a versão da biblioteca de threads. É uma string, ou ``None`` se "
 "essa informação for desconhecida."
 
-#: ../../library/sys.rst:2322
+#: ../../library/sys.rst:2331
 msgid ""
 "When this variable is set to an integer value, it determines the maximum "
 "number of levels of traceback information printed when an unhandled "
@@ -3987,11 +3999,11 @@ msgstr ""
 "menos, todas as informações de traceback são suprimidas e apenas o tipo e o "
 "valor da exceção são impressos."
 
-#: ../../library/sys.rst:2330
+#: ../../library/sys.rst:2339
 msgid "Handle an unraisable exception."
 msgstr "Manipula uma exceção não levantada"
 
-#: ../../library/sys.rst:2332
+#: ../../library/sys.rst:2341
 msgid ""
 "Called when an exception has occurred but there is no way for Python to "
 "handle it. For example, when a destructor raises an exception or during "
@@ -4001,31 +4013,31 @@ msgstr ""
 "Por exemplo, quando um destrutor levanta uma exceção ou durante a coleta de "
 "lixo (:func:`gc.collect`)."
 
-#: ../../library/sys.rst:2336
+#: ../../library/sys.rst:2345
 msgid "The *unraisable* argument has the following attributes:"
 msgstr "O argumento *unraisable* tem os seguintes atributos:"
 
-#: ../../library/sys.rst:2338
+#: ../../library/sys.rst:2347
 msgid ":attr:`!exc_type`: Exception type."
 msgstr ":attr:`!exc_type`: Tipo de exceção."
 
-#: ../../library/sys.rst:2339
+#: ../../library/sys.rst:2348
 msgid ":attr:`!exc_value`: Exception value, can be ``None``."
 msgstr ":attr:`!exc_value`: Valor da exceção, pode ser ``None``."
 
-#: ../../library/sys.rst:2340
+#: ../../library/sys.rst:2349
 msgid ":attr:`!exc_traceback`: Exception traceback, can be ``None``."
 msgstr ":attr:`!exc_traceback`: Traceback da exceção, pode ser ``None``."
 
-#: ../../library/sys.rst:2341
+#: ../../library/sys.rst:2350
 msgid ":attr:`!err_msg`: Error message, can be ``None``."
 msgstr ":attr:`!err_msg`: Mensagem de erro, pode ser ``None``."
 
-#: ../../library/sys.rst:2342
+#: ../../library/sys.rst:2351
 msgid ":attr:`!object`: Object causing the exception, can be ``None``."
 msgstr ":attr:`!object`: O objeto que causa a exceção pode ser ``None``."
 
-#: ../../library/sys.rst:2344
+#: ../../library/sys.rst:2353
 msgid ""
 "The default hook formats :attr:`!err_msg` and :attr:`!object` as: "
 "``f'{err_msg}: {object!r}'``; use \"Exception ignored in\" error message "
@@ -4034,7 +4046,7 @@ msgid ""
 "using :ref:`environment variables <using-on-controlling-color>`."
 msgstr ""
 
-#: ../../library/sys.rst:2350
+#: ../../library/sys.rst:2359
 msgid ""
 ":func:`sys.unraisablehook` can be overridden to control how unraisable "
 "exceptions are handled."
@@ -4042,15 +4054,15 @@ msgstr ""
 ":func:`sys.unraisablehook` pode ser substituída para controlar como exceções "
 "não levantáveis são manipuladas."
 
-#: ../../library/sys.rst:2353
+#: ../../library/sys.rst:2362
 msgid "Exceptions are now printed with colorful text."
 msgstr ""
 
-#: ../../library/sys.rst:2358
+#: ../../library/sys.rst:2367
 msgid ":func:`excepthook` which handles uncaught exceptions."
 msgstr ":func:`excepthook`, que manipula exceções não capturadas."
 
-#: ../../library/sys.rst:2362
+#: ../../library/sys.rst:2371
 msgid ""
 "Storing :attr:`!exc_value` using a custom hook can create a reference cycle. "
 "It should be cleared explicitly to break the reference cycle when the "
@@ -4060,7 +4072,7 @@ msgstr ""
 "ciclo de referência. Ele deve ser limpo explicitamente para quebrar o ciclo "
 "de referência quando a exceção não for mais necessária."
 
-#: ../../library/sys.rst:2366
+#: ../../library/sys.rst:2375
 msgid ""
 "Storing :attr:`!object` using a custom hook can resurrect it if it is set to "
 "an object which is being finalized. Avoid storing :attr:`!object` after the "
@@ -4071,7 +4083,7 @@ msgstr ""
 "armazenar :attr:`!object` após o gancho personalizado ser concluído para "
 "evitar ressuscitar objetos."
 
-#: ../../library/sys.rst:2370 ../../library/sys.rst:2372
+#: ../../library/sys.rst:2379 ../../library/sys.rst:2381
 msgid ""
 "Raise an auditing event ``sys.unraisablehook`` with arguments *hook*, "
 "*unraisable* when an exception that cannot be handled occurs. The "
@@ -4083,7 +4095,7 @@ msgstr ""
 "objeto *unraisable* é o mesmo que será passado para o gancho. Se nenhum "
 "gancho tiver sido definido, *hook* pode ser ``None``."
 
-#: ../../library/sys.rst:2381
+#: ../../library/sys.rst:2390
 msgid ""
 "A string containing the version number of the Python interpreter plus "
 "additional information on the build number and compiler used.  This string "
@@ -4097,7 +4109,7 @@ msgstr ""
 "extraia informações de versão dela, em vez disso, use :data:`version_info` e "
 "as funções fornecidas pelo módulo :mod:`platform`."
 
-#: ../../library/sys.rst:2390
+#: ../../library/sys.rst:2399
 msgid ""
 "The C API version, equivalent to the C macro :c:macro:`PYTHON_API_VERSION`. "
 "Defined for backwards compatibility."
@@ -4105,7 +4117,7 @@ msgstr ""
 "A versão da API C, equivalente à macro C  :c:macro:`PYTHON_API_VERSION`. "
 "Definido para retrocompatibilidade."
 
-#: ../../library/sys.rst:2393
+#: ../../library/sys.rst:2402
 msgid ""
 "Currently, this constant is not updated in new Python versions, and is not "
 "useful for versioning. This may change in the future."
@@ -4113,7 +4125,7 @@ msgstr ""
 "Atualmente, essa constante não é atualizada nas novas versões de Python e "
 "não é útil para controle de versão. Isso pode mudar no futuro."
 
-#: ../../library/sys.rst:2399
+#: ../../library/sys.rst:2408
 msgid ""
 "A tuple containing the five components of the version number: *major*, "
 "*minor*, *micro*, *releaselevel*, and *serial*.  All values except "
@@ -4131,11 +4143,11 @@ msgstr ""
 "podem ser acessados por nome, então ``sys.version_info[0]`` é equivalente a "
 "``sys.version_info.major`` e assim por diante."
 
-#: ../../library/sys.rst:2407
+#: ../../library/sys.rst:2416
 msgid "Added named component attributes."
 msgstr "Adiciona componentes nomeados como atributos."
 
-#: ../../library/sys.rst:2412
+#: ../../library/sys.rst:2421
 msgid ""
 "This is an implementation detail of the warnings framework; do not modify "
 "this value.  Refer to the :mod:`warnings` module for more information on the "
@@ -4145,7 +4157,7 @@ msgstr ""
 "este valor. Consulte o módulo :mod:`warnings` para obter mais informações "
 "sobre o framework de avisos."
 
-#: ../../library/sys.rst:2419
+#: ../../library/sys.rst:2428
 msgid ""
 "The version number used to form registry keys on Windows platforms. This is "
 "stored as string resource 1000 in the Python DLL.  The value is normally the "
@@ -4154,7 +4166,7 @@ msgid ""
 "has no effect on the registry keys used by Python."
 msgstr ""
 
-#: ../../library/sys.rst:2431
+#: ../../library/sys.rst:2440
 msgid ""
 "Namespace containing functions and constants for register callbacks and "
 "controlling monitoring events. See  :mod:`sys.monitoring` for details."
@@ -4163,7 +4175,7 @@ msgstr ""
 "registro e controle de eventos de monitoramento. Veja :mod:`sys.monitoring` "
 "para detalhes."
 
-#: ../../library/sys.rst:2437
+#: ../../library/sys.rst:2446
 msgid ""
 "A dictionary of the various implementation-specific flags passed through "
 "the :option:`-X` command-line option.  Option names are either mapped to "
@@ -4174,7 +4186,7 @@ msgstr ""
 "para seus valores, se fornecidos explicitamente, ou para :const:`True`. "
 "Exemplo:"
 
-#: ../../library/sys.rst:2441
+#: ../../library/sys.rst:2450
 msgid ""
 "$ ./python -Xa=b -Xc\n"
 "Python 3.2a3+ (py3k, Oct 16 2010, 20:14:50)\n"
@@ -4194,7 +4206,7 @@ msgstr ""
 ">>> sys._xoptions\n"
 "{'a': 'b', 'c': True}"
 
-#: ../../library/sys.rst:2453
+#: ../../library/sys.rst:2462
 msgid ""
 "This is a CPython-specific way of accessing options passed through :option:`-"
 "X`.  Other implementations may export them through other means, or not at "
@@ -4204,11 +4216,11 @@ msgstr ""
 "por :option:`-X`. Outras implementações podem exportá-las por outros meios, "
 "ou não exportá-las."
 
-#: ../../library/sys.rst:2461
+#: ../../library/sys.rst:2470
 msgid "Citations"
 msgstr "Citações"
 
-#: ../../library/sys.rst:2462
+#: ../../library/sys.rst:2471
 msgid ""
 "ISO/IEC 9899:1999.  \"Programming languages -- C.\"  A public draft of this "
 "standard is available at https://www.open-std.org/jtc1/sc22/wg14/www/docs/"
@@ -4230,19 +4242,19 @@ msgstr "objeto"
 msgid "traceback"
 msgstr "traceback"
 
-#: ../../library/sys.rst:1071 ../../library/sys.rst:1860
+#: ../../library/sys.rst:1071 ../../library/sys.rst:1869
 msgid "profile function"
 msgstr "função de perfilação"
 
-#: ../../library/sys.rst:1071 ../../library/sys.rst:1860
+#: ../../library/sys.rst:1071 ../../library/sys.rst:1869
 msgid "profiler"
 msgstr "perfilador"
 
-#: ../../library/sys.rst:1080 ../../library/sys.rst:1943
+#: ../../library/sys.rst:1080 ../../library/sys.rst:1952
 msgid "trace function"
 msgstr "função de rastreamento"
 
-#: ../../library/sys.rst:1080 ../../library/sys.rst:1943
+#: ../../library/sys.rst:1080 ../../library/sys.rst:1952
 msgid "debugger"
 msgstr "depurador"
 

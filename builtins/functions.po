@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Python 3.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-15 19:30+0000\n"
+"POT-Creation-Date: 2026-11-29 21:30+0000\n"
 "PO-Revision-Date: 2026-09-13 17:09+0000\n"
 "Last-Translator: Rafael Fontenelle <rffontenelle@gmail.com>, 2026\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/python-doc/"
@@ -4551,26 +4551,21 @@ msgstr ""
 
 #: ../../builtins/functions.rst:2349
 msgid ""
-"This function is invoked by the :keyword:`import` statement.  It can be "
-"replaced (by importing the :mod:`builtins` module and assigning to "
-"``builtins.__import__``) in order to change semantics of the :keyword:`!"
-"import` statement, but doing so is **strongly** discouraged as it is usually "
-"simpler to use import hooks (see :pep:`302`) to attain the same goals and "
-"does not cause issues with code which assumes the default import "
-"implementation is in use.  Direct use of :func:`__import__` is also "
-"discouraged in favor of :func:`importlib.import_module`."
+"Eager :keyword:`import` statements call this function. For :ref:`lazy "
+"imports <lazy-imports>`, Python calls this function at resolution."
 msgstr ""
-"Esta função é chamada pela instrução :keyword:`import`. Ela pode ser "
-"substituída (importando o módulo :mod:`builtins` e atribuindo a "
-"``builtins.__import__``) para alterar a semântica da instrução :keyword:`!"
-"import`, mas isso é **fortemente** desencorajado, pois geralmente é mais "
-"simples usar ganchos de importação (consulte :pep:`302`) para atingir os "
-"mesmos objetivos e não causa problemas com o código que pressupõe que a "
-"implementação de importação padrão esteja em uso. O uso direto "
-"de :func:`__import__` também é desencorajado em favor "
-"de :func:`importlib.import_module`."
 
-#: ../../builtins/functions.rst:2358
+#: ../../builtins/functions.rst:2353
+msgid ""
+"You can replace :func:`__import__` through an assignment to "
+"``builtins.__import__``.  :ref:`Import hooks <import-hooks>` usually provide "
+"a simpler way to customize imports. A replacement can cause problems for "
+"code that expects the default import implementation. Do not "
+"replace :func:`__import__` unless import hooks cannot supply the required "
+"behavior. To import a module by name, use :func:`importlib.import_module`."
+msgstr ""
+
+#: ../../builtins/functions.rst:2361
 msgid ""
 "The function imports the module *name*, potentially using the given "
 "*globals* and *locals* to determine how to interpret the name in a package "
@@ -4586,7 +4581,7 @@ msgstr ""
 "seu argumento *locals* e usa seus *globals* apenas para determinar o "
 "contexto do pacote da instrução :keyword:`import`."
 
-#: ../../builtins/functions.rst:2365
+#: ../../builtins/functions.rst:2368
 msgid ""
 "*level* specifies whether to use absolute or relative imports. ``0`` (the "
 "default) means only perform absolute imports.  For relative imports, ``1`` "
@@ -4598,7 +4593,7 @@ msgstr ""
 "importações relativas, ``1`` refere-se ao pacote atual, ``2`` ao seu pacote "
 "pai, e assim por diante (consulte a :pep:`328` para obter detalhes)."
 
-#: ../../builtins/functions.rst:2370
+#: ../../builtins/functions.rst:2373
 msgid ""
 "When the *name* variable is of the form ``package.module``, normally, the "
 "top-level package (the name up till the first dot) is returned, *not* the "
@@ -4610,7 +4605,7 @@ msgstr ""
 "módulo nomeado por *name*. No entanto, quando um argumento *fromlist* não "
 "vazio é fornecido, o módulo nomeado por *name* é retornado."
 
-#: ../../builtins/functions.rst:2375
+#: ../../builtins/functions.rst:2378
 msgid ""
 "For example, the statement ``import spam`` results in bytecode resembling "
 "the following code::"
@@ -4618,19 +4613,19 @@ msgstr ""
 "Por exemplo, a instrução ``import spam`` resulta em bytecode semelhante ao "
 "seguinte código::"
 
-#: ../../builtins/functions.rst:2378
+#: ../../builtins/functions.rst:2381
 msgid "spam = __import__('spam', globals(), locals(), [], 0)"
 msgstr "spam = __import__('spam', globals(), locals(), [], 0)"
 
-#: ../../builtins/functions.rst:2380
+#: ../../builtins/functions.rst:2383
 msgid "The statement ``import spam.ham`` results in this call::"
 msgstr "A instrução ``import spam.presunto`` resulta nesta chamada::"
 
-#: ../../builtins/functions.rst:2382
+#: ../../builtins/functions.rst:2385
 msgid "spam = __import__('spam.ham', globals(), locals(), [], 0)"
 msgstr "spam = __import__('spam.presunto', globals(), locals(), [], 0)"
 
-#: ../../builtins/functions.rst:2384
+#: ../../builtins/functions.rst:2387
 msgid ""
 "Note how :func:`__import__` returns the toplevel module here because this is "
 "the object that is bound to a name by the :keyword:`import` statement."
@@ -4638,7 +4633,7 @@ msgstr ""
 "Observe como :func:`__import__` retorna o módulo de nível superior aqui, "
 "porque este é o objeto vinculado a um nome pela instrução :keyword:`import`."
 
-#: ../../builtins/functions.rst:2387
+#: ../../builtins/functions.rst:2390
 msgid ""
 "On the other hand, the statement ``from spam.ham import eggs, sausage as "
 "saus`` results in ::"
@@ -4646,7 +4641,7 @@ msgstr ""
 "Por outro lado, a instrução ``from spam.presunto import ovos, salsicha as "
 "sals`` resulta em ::"
 
-#: ../../builtins/functions.rst:2390
+#: ../../builtins/functions.rst:2393
 msgid ""
 "_temp = __import__('spam.ham', globals(), locals(), ['eggs', 'sausage'], 0)\n"
 "eggs = _temp.eggs\n"
@@ -4657,7 +4652,7 @@ msgstr ""
 "ovos = _temp.ovos\n"
 "sals = _temp.salsicha"
 
-#: ../../builtins/functions.rst:2394
+#: ../../builtins/functions.rst:2397
 msgid ""
 "Here, the ``spam.ham`` module is returned from :func:`__import__`.  From "
 "this object, the names to import are retrieved and assigned to their "
@@ -4667,7 +4662,7 @@ msgstr ""
 "desse objeto, os nomes a serem importados são recuperados e atribuídos aos "
 "seus respectivos nomes."
 
-#: ../../builtins/functions.rst:2398
+#: ../../builtins/functions.rst:2401
 msgid ""
 "If you simply want to import a module (potentially within a package) by "
 "name, use :func:`importlib.import_module`."
@@ -4675,7 +4670,7 @@ msgstr ""
 "Se você simplesmente deseja importar um módulo (potencialmente dentro de um "
 "pacote) pelo nome, use :func:`importlib.import_module`."
 
-#: ../../builtins/functions.rst:2401
+#: ../../builtins/functions.rst:2404
 msgid ""
 "Negative values for *level* are no longer supported (which also changes the "
 "default value to 0)."
@@ -4683,7 +4678,7 @@ msgstr ""
 "Valores negativos para *level* não são mais suportados (o que também altera "
 "o valor padrão para 0)."
 
-#: ../../builtins/functions.rst:2405
+#: ../../builtins/functions.rst:2408
 msgid ""
 "When the command line options :option:`-E` or :option:`-I` are being used, "
 "the environment variable :envvar:`PYTHONCASEOK` is now ignored."
