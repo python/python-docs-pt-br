@@ -291,7 +291,6 @@
         ├── 2.4.po                        60.0% translated 192/318
         ├── 2.5.po                        66.0% translated 300/452
         ├── 2.6.po                        64.0% translated 402/626
-        ├── 2.7.po                        99.0% translated 497/498
         ├── 3.0.po                        90.0% translated 191/212
         ├── 3.1.po                        86.0% translated 114/132
         ├── 3.10.po                       99.0% translated 547/550
