@@ -1,6 +1,5 @@
 1 directory  56.11% done
 └── 3.15/  56.11% done
-    ├── glossary.po                       99.0% translated 503/505
     ├── builtins/  98.99% done
     │   ├── functions.po                  99.0% translated 538/540
     │   └── stdtypes.po                   99.0% translated 1645/1660
@@ -229,7 +228,7 @@
     │   ├── tarfile.po                    54.0% translated 201/370
     │   ├── tempfile.po                    9.0% translated    9/91
     │   ├── termios.po                    83.0% translated   25/30
-    │   ├── test.po                       26.0% translated 102/385
+    │   ├── test.po                       26.0% translated 103/385
     │   ├── textwrap.po                   98.0% translated   57/58
     │   ├── threading.po                  13.0% translated  42/308
     │   ├── time.po                       99.0% translated 280/281
@@ -271,12 +270,11 @@
     │   ├── zipfile.po                    96.0% translated 209/216
     │   ├── zlib.po                       91.0% translated  94/103
     │   └── zoneinfo.po                   44.0% translated   37/84
-    ├── reference/  89.17% done
+    ├── reference/  89.20% done
     │   ├── datamodel.po                  95.0% translated 874/916
     │   ├── expressions.po                75.0% translated 496/653
     │   ├── import.po                     98.0% translated 201/204
-    │   ├── lexical_analysis.po           99.0% translated 476/477
-    │   └── simple_stmts.po               87.0% translated 282/322
+    │   └── simple_stmts.po               88.0% translated 285/322
     ├── tutorial/  99.75% done
     │   └── modules.po                    96.0% translated 113/117
     ├── using/  84.21% done
