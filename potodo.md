@@ -211,7 +211,7 @@
     │   ├── tarfile.po                    54.0% translated 201/368
     │   ├── tempfile.po                    9.0% translated    9/91
     │   ├── termios.po                    83.0% translated   25/30
-    │   ├── test.po                       26.0% translated 102/381
+    │   ├── test.po                       27.0% translated 103/381
     │   ├── textwrap.po                   98.0% translated   57/58
     │   ├── threading.po                  14.0% translated  40/284
     │   ├── time.po                       99.0% translated 278/279
