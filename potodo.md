@@ -208,4 +208,4 @@
         ├── 3.5.po                        22.0% translated 128/578
         ├── 3.6.po                        43.0% translated 234/544
         ├── 3.7.po                        43.0% translated 249/568
-        └── changelog.po                  22.0% translated 3015/13250
+        └── changelog.po                  22.0% translated 3017/13253
