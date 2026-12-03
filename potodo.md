@@ -1,5 +1,5 @@
-1 directory  56.09% done
-└── 3.15/  56.09% done
+1 directory  56.11% done
+└── 3.15/  56.11% done
     ├── builtins/  98.99% done
     │   ├── functions.po                  99.0% translated 538/540
     │   └── stdtypes.po                   99.0% translated 1645/1660
@@ -82,7 +82,7 @@
     │   ├── sorting.po                    53.0% translated   48/90
     │   └── unicode.po                    19.0% translated  28/143
     ├── installing/  100.00% done
-    ├── library/  52.20% done
+    ├── library/  52.25% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   97.0% translated 420/432
@@ -235,7 +235,7 @@
     │   ├── timeit.po                     91.0% translated   65/71
     │   ├── tkinter.dnd.po                45.0% translated    9/20
     │   ├── tkinter.messagebox.po         93.0% translated   40/43
-    │   ├── tkinter.po                    24.0% translated 307/1254
+    │   ├── tkinter.po                    25.0% translated 315/1254
     │   ├── tkinter.ttk.po                24.0% translated 118/476
     │   ├── tokenize.po                   67.0% translated   42/62
     │   ├── tomllib.po                    98.0% translated   68/69
@@ -270,11 +270,10 @@
     │   ├── zipfile.po                    96.0% translated 209/216
     │   ├── zlib.po                       91.0% translated  94/103
     │   └── zoneinfo.po                   44.0% translated   37/84
-    ├── reference/  89.14% done
+    ├── reference/  89.21% done
     │   ├── datamodel.po                  95.0% translated 874/916
     │   ├── expressions.po                75.0% translated 496/653
     │   ├── import.po                     98.0% translated 201/204
-    │   ├── lexical_analysis.po           99.0% translated 476/477
     │   └── simple_stmts.po               88.0% translated 285/322
     ├── tutorial/  99.75% done
     │   └── modules.po                    96.0% translated 113/117
