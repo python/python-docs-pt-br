@@ -1,7 +1,7 @@
-1 directory  57.82% done
-└── 3.14/  57.82% done
-    ├── builtins/  99.28% done
-    │   └── stdtypes.po                   99.0% translated 1572/1584
+1 directory  57.80% done
+└── 3.14/  57.80% done
+    ├── builtins/  99.07% done
+    │   └── stdtypes.po                   98.0% translated 1572/1594
     ├── c-api/  51.66% done
     │   ├── bool.po                       81.0% translated    9/11
     │   ├── bytes.po                      93.0% translated   73/78
@@ -74,7 +74,7 @@
     │   ├── sorting.po                    54.0% translated   50/92
     │   └── unicode.po                    20.0% translated  30/145
     ├── installing/  100.00% done
-    ├── library/  54.25% done
+    ├── library/  54.24% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   97.0% translated 409/420
@@ -155,7 +155,7 @@
     │   ├── html.parser.po                92.0% translated   59/64
     │   ├── http.client.po                37.0% translated  44/118
     │   ├── http.cookiejar.po              4.0% translated   7/159
-    │   ├── http.cookies.po               13.0% translated    7/52
+    │   ├── http.cookies.po               12.0% translated    7/55
     │   ├── http.po                       99.0% translated 246/247
     │   ├── http.server.po                11.0% translated  16/141
     │   ├── imaplib.po                    10.0% translated  14/137
@@ -164,12 +164,14 @@
     │   ├── inspect.po                    35.0% translated 152/423
     │   ├── io.po                         22.0% translated  66/289
     │   ├── itertools.po                  75.0% translated 149/198
+    │   ├── linecache.po                  94.0% translated   16/17
     │   ├── locale.po                     99.0% translated 162/163
     │   ├── logging.handlers.po           63.0% translated 175/277
     │   ├── logging.po                    28.0% translated 107/373
     │   ├── lzma.po                       77.0% translated  99/128
     │   ├── mailbox.po                     7.0% translated  22/308
     │   ├── marshal.po                    60.0% translated   34/56
+    │   ├── mimetypes.po                  98.0% translated   67/68
     │   ├── mmap.po                       26.0% translated   19/71
     │   ├── msvcrt.po                     97.0% translated   46/47
     │   ├── multiprocessing.po            50.0% translated 316/621
@@ -209,7 +211,7 @@
     │   ├── sys.po                        96.0% translated 468/483
     │   ├── syslog.po                     80.0% translated   25/31
     │   ├── tarfile.po                    54.0% translated 201/368
-    │   ├── tempfile.po                    9.0% translated    9/91
+    │   ├── tempfile.po                    9.0% translated    9/93
     │   ├── termios.po                    83.0% translated   25/30
     │   ├── test.po                       27.0% translated 103/381
     │   ├── textwrap.po                   98.0% translated   57/58
@@ -249,19 +251,20 @@
     │   ├── zipfile.po                    96.0% translated 209/216
     │   ├── zlib.po                       98.0% translated   95/96
     │   └── zoneinfo.po                   44.0% translated   37/84
-    ├── reference/  94.25% done
-    │   ├── datamodel.po                  96.0% translated 885/914
+    ├── reference/  94.14% done
+    │   ├── datamodel.po                  96.0% translated 884/914
     │   ├── expressions.po                88.0% translated 531/597
     │   └── simple_stmts.po               96.0% translated 281/291
-    ├── tutorial/  100.00% done
-    ├── using/  83.84% done
+    ├── tutorial/  99.87% done
+    │   └── introduction.po               98.0% translated 118/120
+    ├── using/  83.76% done
     │   ├── cmdline.po                    98.0% translated 264/268
     │   ├── configure.po                  95.0% translated 439/462
     │   ├── ios.po                        95.0% translated   81/85
-    │   ├── mac.po                        98.0% translated   94/95
+    │   ├── mac.po                        97.0% translated   93/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.79% done
+    └── whatsnew/  47.78% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -282,4 +285,4 @@
         ├── 3.7.po                        43.0% translated 247/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  26.0% translated 3874/14886
+        └── changelog.po                  26.0% translated 3874/14892
