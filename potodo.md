@@ -1,8 +1,8 @@
-1 directory  56.09% done
-└── 3.15/  56.09% done
-    ├── builtins/  98.83% done
+1 directory  56.06% done
+└── 3.15/  56.06% done
+    ├── builtins/  98.79% done
     │   ├── functions.po                  99.0% translated 538/540
-    │   └── stdtypes.po                   98.0% translated 1645/1669
+    │   └── stdtypes.po                   98.0% translated 1645/1670
     ├── c-api/  45.87% done
     │   ├── bool.po                       81.0% translated    9/11
     │   ├── buffer.po                     99.0% translated 119/120
@@ -82,7 +82,7 @@
     │   ├── sorting.po                    53.0% translated   48/90
     │   └── unicode.po                    19.0% translated  28/143
     ├── installing/  100.00% done
-    ├── library/  52.24% done
+    ├── library/  52.23% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   97.0% translated 420/432
@@ -139,7 +139,7 @@
     │   ├── email.contentmanager.po       21.0% translated    9/42
     │   ├── email.errors.po               19.0% translated    5/26
     │   ├── email.generator.po            92.0% translated   38/41
-    │   ├── email.header.po                6.0% translated    3/46
+    │   ├── email.header.po                6.0% translated    3/49
     │   ├── email.headerregistry.po       10.0% translated  12/112
     │   ├── email.message.po               6.0% translated   7/111
     │   ├── email.parser.po                6.0% translated    3/48
@@ -277,17 +277,18 @@
     │   ├── expressions.po                75.0% translated 496/653
     │   ├── import.po                     98.0% translated 201/204
     │   └── simple_stmts.po               88.0% translated 285/322
-    ├── tutorial/  99.62% done
+    ├── tutorial/  98.74% done
+    │   ├── classes.po                    96.0% translated 149/154
     │   ├── introduction.po               98.0% translated 118/120
     │   └── modules.po                    96.0% translated 113/117
-    ├── using/  83.72% done
+    ├── using/  83.54% done
     │   ├── cmdline.po                    97.0% translated 276/282
-    │   ├── configure.po                  95.0% translated 465/489
+    │   ├── configure.po                  94.0% translated 464/490
     │   ├── ios.po                        95.0% translated   81/85
     │   ├── mac.po                        98.0% translated   95/96
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    79.0% translated 496/621
-    └── whatsnew/  47.91% done
+    └── whatsnew/  47.92% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -299,8 +300,7 @@
         ├── 3.11.po                       99.0% translated 772/776
         ├── 3.12.po                       99.0% translated 906/909
         ├── 3.13.po                       99.0% translated 987/991
-        ├── 3.14.po                       99.0% translated 1114/1117
-        ├── 3.15.po                       99.0% translated 826/833
+        ├── 3.15.po                       99.0% translated 827/833
         ├── 3.2.po                        11.0% translated  66/576
         ├── 3.3.po                        19.0% translated 134/682
         ├── 3.4.po                        94.0% translated 489/517
@@ -309,4 +309,4 @@
         ├── 3.7.po                        43.0% translated 247/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  25.0% translated 4025/15984
+        └── changelog.po                  25.0% translated 4025/15991
