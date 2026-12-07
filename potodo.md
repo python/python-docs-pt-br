@@ -1,5 +1,5 @@
-1 directory  57.78% done
-└── 3.14/  57.78% done
+1 directory  57.80% done
+└── 3.14/  57.80% done
     ├── builtins/  99.07% done
     │   └── stdtypes.po                   98.0% translated 1572/1594
     ├── c-api/  51.66% done
@@ -255,9 +255,7 @@
     │   ├── datamodel.po                  96.0% translated 884/914
     │   ├── expressions.po                88.0% translated 531/597
     │   └── simple_stmts.po               96.0% translated 281/291
-    ├── tutorial/  98.98% done
-    │   ├── classes.po                    96.0% translated 144/149
-    │   └── introduction.po               98.0% translated 118/120
+    ├── tutorial/  100.00% done
     ├── using/  83.76% done
     │   ├── cmdline.po                    98.0% translated 264/268
     │   ├── configure.po                  95.0% translated 439/462
