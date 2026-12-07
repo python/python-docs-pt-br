@@ -1,7 +1,6 @@
-1 directory  56.06% done
-└── 3.15/  56.06% done
-    ├── builtins/  98.79% done
-    │   ├── functions.po                  99.0% translated 538/540
+1 directory  56.09% done
+└── 3.15/  56.09% done
+    ├── builtins/  98.94% done
     │   └── stdtypes.po                   98.0% translated 1645/1670
     ├── c-api/  45.87% done
     │   ├── bool.po                       81.0% translated    9/11
@@ -277,10 +276,7 @@
     │   ├── expressions.po                75.0% translated 496/653
     │   ├── import.po                     98.0% translated 201/204
     │   └── simple_stmts.po               88.0% translated 285/322
-    ├── tutorial/  98.74% done
-    │   ├── classes.po                    96.0% translated 149/154
-    │   ├── introduction.po               98.0% translated 118/120
-    │   └── modules.po                    96.0% translated 113/117
+    ├── tutorial/  100.00% done
     ├── using/  83.54% done
     │   ├── cmdline.po                    97.0% translated 276/282
     │   ├── configure.po                  94.0% translated 464/490
