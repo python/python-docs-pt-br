@@ -1,7 +1,7 @@
 1 directory  57.80% done
 └── 3.14/  57.80% done
-    ├── builtins/  99.07% done
-    │   └── stdtypes.po                   98.0% translated 1572/1594
+    ├── builtins/  99.02% done
+    │   └── stdtypes.po                   98.0% translated 1572/1595
     ├── c-api/  51.66% done
     │   ├── bool.po                       81.0% translated    9/11
     │   ├── bytes.po                      93.0% translated   73/78
@@ -181,7 +181,7 @@
     │   ├── operator.po                   91.0% translated 173/189
     │   ├── optparse.po                   78.0% translated 420/532
     │   ├── os.path.po                    85.0% translated  96/112
-    │   ├── os.po                         94.0% translated 1011/1073
+    │   ├── os.po                         94.0% translated 1011/1074
     │   ├── pdb.po                        98.0% translated 177/179
     │   ├── pickle.po                     97.0% translated 244/251
     │   ├── platform.po                   98.0% translated   88/89
@@ -263,7 +263,7 @@
     │   ├── mac.po                        97.0% translated   93/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.77% done
+    └── whatsnew/  47.76% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -283,4 +283,4 @@
         ├── 3.7.po                        43.0% translated 247/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  26.0% translated 3874/14898
+        └── changelog.po                  25.0% translated 3874/14903
