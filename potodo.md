@@ -1,5 +1,5 @@
-1 directory  59.03% done
-└── 3.13/  59.03% done
+1 directory  59.01% done
+└── 3.13/  59.01% done
     ├── builtins/  99.75% done
     │   └── stdtypes.po                   99.0% translated 1444/1446
     ├── c-api/  53.81% done
@@ -53,7 +53,7 @@
     │   ├── sorting.po                    66.0% translated   50/75
     │   └── unicode.po                    20.0% translated  30/145
     ├── installing/  100.00% done
-    ├── library/  57.01% done
+    ├── library/  56.99% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── array.po                      90.0% translated   80/88
     │   ├── asyncio-dev.po                59.0% translated   50/84
@@ -108,7 +108,7 @@
     │   ├── html.parser.po                92.0% translated   59/64
     │   ├── http.client.po                38.0% translated  45/118
     │   ├── http.cookiejar.po              4.0% translated   7/159
-    │   ├── http.cookies.po               14.0% translated    7/49
+    │   ├── http.cookies.po               13.0% translated    7/52
     │   ├── http.server.po                12.0% translated  16/128
     │   ├── idle.po                       99.0% translated 296/297
     │   ├── imaplib.po                    11.0% translated  14/124
@@ -141,14 +141,14 @@
     │   ├── signal.po                     97.0% translated 139/143
     │   ├── site.po                       91.0% translated   57/62
     │   ├── smtplib.po                    29.0% translated  37/124
-    │   ├── socket.po                     14.0% translated  54/367
+    │   ├── socket.po                     14.0% translated  54/368
     │   ├── sqlite3.po                    24.0% translated 116/481
     │   ├── ssl.po                        11.0% translated  61/548
     │   ├── struct.po                     47.0% translated  93/195
     │   ├── subprocess.po                 45.0% translated 149/330
     │   ├── symtable.po                    9.0% translated    6/65
-    │   ├── sys.po                        99.0% translated 441/443
-    │   ├── tarfile.po                    54.0% translated 190/348
+    │   ├── sys.po                        98.0% translated 441/448
+    │   ├── tarfile.po                    54.0% translated 190/350
     │   ├── tempfile.po                   10.0% translated    9/90
     │   ├── test.po                       35.0% translated 118/330
     │   ├── threading.po                  14.0% translated  39/274
@@ -188,11 +188,12 @@
     │   ├── expressions.po                99.0% translated 536/537
     │   └── simple_stmts.po               98.0% translated 287/291
     ├── tutorial/  100.00% done
-    ├── using/  98.56% done
+    ├── using/  98.24% done
+    │   ├── cmdline.po                    98.0% translated 248/252
     │   ├── configure.po                  99.0% translated 406/407
     │   ├── mac.po                        97.0% translated   94/96
     │   └── windows.po                    99.0% translated 387/389
-    └── whatsnew/  45.93% done
+    └── whatsnew/  45.89% done
         ├── 2.3.po                        83.0% translated 325/387
         ├── 2.4.po                        60.0% translated 194/319
         ├── 2.5.po                        66.0% translated 301/452
@@ -208,4 +209,4 @@
         ├── 3.5.po                        22.0% translated 128/578
         ├── 3.6.po                        43.0% translated 234/544
         ├── 3.7.po                        43.0% translated 249/568
-        └── changelog.po                  22.0% translated 3017/13253
+        └── changelog.po                  22.0% translated 3017/13266
