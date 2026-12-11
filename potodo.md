@@ -201,7 +201,7 @@
     │   ├── pprint.po                     88.0% translated   48/54
     │   ├── profile.po                     7.0% translated    6/78
     │   ├── profiling.po                   4.0% translated    4/89
-    │   ├── profiling_sampling.po          0.0% translated   4/467
+    │   ├── profiling_sampling.po          1.0% translated   5/467
     │   ├── profiling_tracing.po           4.0% translated    4/84
     │   ├── pstats.po                     14.0% translated  19/129
     │   ├── pyexpat.po                    11.0% translated  20/178
@@ -287,7 +287,7 @@
     │   ├── mac.po                        98.0% translated   95/96
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    79.0% translated 496/621
-    └── whatsnew/  47.91% done
+    └── whatsnew/  47.92% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -299,7 +299,7 @@
         ├── 3.11.po                       99.0% translated 772/776
         ├── 3.12.po                       99.0% translated 906/909
         ├── 3.13.po                       99.0% translated 987/991
-        ├── 3.15.po                       99.0% translated 828/833
+        ├── 3.15.po                       99.0% translated 829/833
         ├── 3.2.po                        11.0% translated  66/576
         ├── 3.3.po                        19.0% translated 134/682
         ├── 3.4.po                        94.0% translated 489/517
