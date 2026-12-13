@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Python 3.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-17 16:44+0000\n"
+"POT-Creation-Date: 2026-12-12 06:50+0000\n"
 "PO-Revision-Date: 2025-09-16 00:02+0000\n"
 "Last-Translator: Rafael Fontenelle <rffontenelle@gmail.com>, 2026\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/python-doc/"
@@ -996,26 +996,21 @@ msgstr ""
 #: ../../library/weakref.rst:554
 msgid ""
 "Starting with Python 3.4, :meth:`~object.__del__` methods no longer prevent "
-"reference cycles from being garbage collected, and module globals are no "
-"longer forced to :const:`None` during :term:`interpreter shutdown`. So this "
-"code should work without any issues on CPython."
+"reference cycles from being garbage collected, and most modules are garbage "
+"collected during :term:`interpreter shutdown` instead of having their "
+"globals forced to :const:`None`. But globals of modules that are still alive "
+"late in the shutdown can still be replaced by :const:`None`, so a :meth:`!"
+"__del__` method called at that time may fail."
 msgstr ""
-"A partir do Python 3.4, os métodos :meth:`~object.__del__` não impedem mais "
-"que os ciclos de referência sejam coletados como lixo, e os módulos globais "
-"não são mais forçados a :const:`None` durante :term:`desligamento do "
-"interpretador`. Então, esse código deve funcionar sem problemas no CPython."
 
-#: ../../library/weakref.rst:559
+#: ../../library/weakref.rst:562
 msgid ""
-"However, handling of :meth:`~object.__del__` methods is notoriously "
+"Moreover, handling of :meth:`~object.__del__` methods is notoriously "
 "implementation specific, since it depends on internal details of the "
 "interpreter's garbage collector implementation."
 msgstr ""
-"Entretanto, o tratamento dos métodos :meth:`~object.__del__` é notoriamente "
-"específico da implementação, pois depende de detalhes internos da "
-"implementação do coletor de lixo do interpretador."
 
-#: ../../library/weakref.rst:563
+#: ../../library/weakref.rst:566
 msgid ""
 "A more robust alternative can be to define a finalizer which only references "
 "the specific functions and objects that it needs, rather than having access "
@@ -1025,7 +1020,7 @@ msgstr ""
 "referência apenas às funções e objetos específicos de que necessita, em vez "
 "de ter acesso ao estado completo do objeto::"
 
-#: ../../library/weakref.rst:567
+#: ../../library/weakref.rst:570
 msgid ""
 "class TempDir:\n"
 "    def __init__(self):\n"
@@ -1051,7 +1046,7 @@ msgstr ""
 "    def removed(self):\n"
 "        return not self._finalizer.alive"
 
-#: ../../library/weakref.rst:579
+#: ../../library/weakref.rst:582
 msgid ""
 "Defined like this, our finalizer only receives a reference to the details it "
 "needs to clean up the directory appropriately. If the object never gets "
@@ -1061,7 +1056,7 @@ msgstr ""
 "que ele precisa para limpar o diretório apropriadamente. Se o objeto nunca "
 "for coletado como lixo, o finalizador ainda será chamado na saída."
 
-#: ../../library/weakref.rst:583
+#: ../../library/weakref.rst:586
 msgid ""
 "The other advantage of weakref based finalizers is that they can be used to "
 "register finalizers for classes where the definition is controlled by a "
@@ -1072,7 +1067,7 @@ msgstr ""
 "é controlada por terceiros, como executar código quando um módulo é "
 "descarregado::"
 
-#: ../../library/weakref.rst:587
+#: ../../library/weakref.rst:590
 msgid ""
 "import weakref, sys\n"
 "def unloading_module():\n"
@@ -1084,7 +1079,7 @@ msgstr ""
 "    # referência implícita aos globais do módulo do corpo da função\n"
 "weakref.finalize(sys.modules[__name__], unloading_module)"
 
-#: ../../library/weakref.rst:595
+#: ../../library/weakref.rst:598
 msgid ""
 "If you create a finalizer object in a daemonic thread just as the program "
 "exits then there is the possibility that the finalizer does not get called "

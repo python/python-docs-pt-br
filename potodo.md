@@ -1,6 +1,7 @@
-1 directory  56.06% done
-└── 3.15/  56.06% done
-    ├── glossary.po                       99.0% translated 505/509
+1 directory  55.90% done
+└── 3.15/  55.90% done
+    ├── glossary.po                       98.0% translated 503/509
+    ├── sphinx.po                         98.0% translated 111/113
     ├── builtins/  98.88% done
     │   └── stdtypes.po                   98.0% translated 1645/1671
     ├── c-api/  45.87% done
@@ -61,31 +62,39 @@
     │   ├── extending.po                  95.0% translated   58/61
     │   ├── library.po                    97.0% translated 140/143
     │   └── programming.po                90.0% translated 453/503
-    ├── howto/  60.09% done
-    │   ├── abi3t-migration.po            19.0% translated  35/179
-    │   ├── annotations.po                94.0% translated   49/52
-    │   ├── curses.po                     89.0% translated 106/118
-    │   ├── descriptor.po                 79.0% translated 180/226
-    │   ├── enum.po                       36.0% translated 112/309
-    │   ├── free-threading-extensions.po  87.0% translated  98/112
+    ├── howto/  57.60% done
+    │   ├── abi3t-migration.po            18.0% translated  34/179
+    │   ├── annotations.po                92.0% translated   48/52
+    │   ├── argparse.po                   99.0% translated 142/143
+    │   ├── asyncio.po                     3.0% translated   4/105
+    │   ├── cporting.po                   80.0% translated     4/5
+    │   ├── curses.po                     87.0% translated 103/118
+    │   ├── descriptor.po                 79.0% translated 179/226
+    │   ├── enum.po                       35.0% translated 111/309
+    │   ├── free-threading-extensions.po  86.0% translated  97/112
     │   ├── free-threading-python.po      67.0% translated   45/67
-    │   ├── functional.po                 61.0% translated 151/247
+    │   ├── functional.po                 60.0% translated 150/247
+    │   ├── gdb_helpers.po                98.0% translated   85/86
+    │   ├── index.po                      90.0% translated   28/31
     │   ├── instrumentation.po            75.0% translated   72/96
-    │   ├── isolating-extensions.po       98.0% translated 132/134
-    │   ├── logging-cookbook.po            9.0% translated  39/433
-    │   ├── logging.po                    98.0% translated 244/247
-    │   ├── mro.po                        99.0% translated 119/120
+    │   ├── isolating-extensions.po       97.0% translated 131/134
+    │   ├── logging-cookbook.po            8.0% translated  38/433
+    │   ├── logging.po                    98.0% translated 243/247
+    │   ├── mro.po                        98.0% translated 118/120
     │   ├── perf_profiling.po             72.0% translated   39/54
-    │   ├── regex.po                      84.0% translated 284/335
+    │   ├── pyporting.po                  90.0% translated   10/11
+    │   ├── regex.po                      84.0% translated 282/335
     │   ├── remote_debugging.po           77.0% translated 120/154
-    │   ├── sockets.po                    54.0% translated   33/61
-    │   ├── sorting.po                    53.0% translated   48/90
-    │   └── unicode.po                    19.0% translated  28/143
+    │   ├── sockets.po                    50.0% translated   31/61
+    │   ├── sorting.po                    52.0% translated   47/90
+    │   ├── timerfd.po                    80.0% translated    8/10
+    │   ├── unicode.po                    18.0% translated  26/143
+    │   └── urllib2.po                    97.0% translated   97/99
     ├── installing/  100.00% done
-    ├── library/  52.18% done
+    ├── library/  52.16% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
-    │   ├── argparse.po                   97.0% translated 420/432
+    │   ├── argparse.po                   96.0% translated 419/432
     │   ├── array.po                      81.0% translated  83/102
     │   ├── ast.po                        98.0% translated 344/348
     │   ├── asyncio-dev.po                60.0% translated   51/84
@@ -104,7 +113,7 @@
     │   ├── asyncio-task.po               58.0% translated 166/285
     │   ├── asyncio-threading.po           0.0% translated    0/21
     │   ├── asyncio-tools.po               4.0% translated    1/23
-    │   ├── asyncio.po                    86.0% translated   31/36
+    │   ├── asyncio.po                    80.0% translated   29/36
     │   ├── atexit.po                     47.0% translated   11/23
     │   ├── base64.po                     14.0% translated   14/99
     │   ├── bdb.po                        95.0% translated 111/116
@@ -147,7 +156,7 @@
     │   ├── email.parser.po                6.0% translated    3/48
     │   ├── email.po                      78.0% translated   18/23
     │   ├── email.policy.po               10.0% translated  11/110
-    │   ├── email.utils.po                61.0% translated   22/36
+    │   ├── email.utils.po                58.0% translated   21/36
     │   ├── enum.po                       46.0% translated 121/258
     │   ├── errno.po                      71.0% translated 115/161
     │   ├── faulthandler.po                7.0% translated    4/55
@@ -259,6 +268,7 @@
     │   ├── venv.po                       99.0% translated 138/139
     │   ├── warnings.po                   45.0% translated  75/166
     │   ├── wave.po                       25.0% translated   19/74
+    │   ├── weakref.po                    97.0% translated   94/96
     │   ├── webbrowser.po                 90.0% translated   84/93
     │   ├── winreg.po                     96.0% translated 176/183
     │   ├── wsgiref.po                    51.0% translated  70/135
@@ -280,26 +290,27 @@
     │   ├── import.po                     98.0% translated 201/204
     │   └── simple_stmts.po               88.0% translated 285/322
     ├── tutorial/  100.00% done
-    ├── using/  83.54% done
+    ├── using/  83.45% done
     │   ├── cmdline.po                    97.0% translated 276/282
-    │   ├── configure.po                  94.0% translated 464/490
+    │   ├── configure.po                  94.0% translated 464/491
     │   ├── ios.po                        95.0% translated   81/85
     │   ├── mac.po                        98.0% translated   95/96
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    79.0% translated 496/621
-    └── whatsnew/  47.92% done
+    └── whatsnew/  47.89% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
         ├── 2.5.po                        66.0% translated 300/452
         ├── 2.6.po                        64.0% translated 402/626
+        ├── 2.7.po                        99.0% translated 497/498
         ├── 3.0.po                        90.0% translated 191/212
         ├── 3.1.po                        86.0% translated 114/132
         ├── 3.10.po                       99.0% translated 547/550
         ├── 3.11.po                       99.0% translated 772/776
         ├── 3.12.po                       99.0% translated 906/909
         ├── 3.13.po                       99.0% translated 987/991
-        ├── 3.15.po                       99.0% translated 829/833
+        ├── 3.15.po                       99.0% translated 829/835
         ├── 3.2.po                        11.0% translated  66/576
         ├── 3.3.po                        19.0% translated 134/682
         ├── 3.4.po                        94.0% translated 489/517
@@ -308,4 +319,4 @@
         ├── 3.7.po                        43.0% translated 247/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  25.0% translated 4025/16002
+        └── changelog.po                  25.0% translated 4025/16009
