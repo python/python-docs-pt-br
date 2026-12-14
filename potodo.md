@@ -1,10 +1,10 @@
-1 directory  57.59% done
-└── 3.14/  57.59% done
-    ├── glossary.po                       98.0% translated 501/507
+1 directory  57.55% done
+└── 3.14/  57.55% done
+    ├── glossary.po                       98.0% translated 499/507
     ├── sphinx.po                         98.0% translated 111/113
     ├── builtins/  99.02% done
     │   └── stdtypes.po                   98.0% translated 1572/1595
-    ├── c-api/  51.66% done
+    ├── c-api/  51.65% done
     │   ├── bool.po                       81.0% translated    9/11
     │   ├── bytes.po                      93.0% translated   73/78
     │   ├── code.po                       95.0% translated   79/83
@@ -33,6 +33,7 @@
     │   ├── refcounting.po                30.0% translated   15/50
     │   ├── reflection.po                 94.0% translated   17/18
     │   ├── set.po                        80.0% translated   28/35
+    │   ├── slice.po                      96.0% translated   25/26
     │   ├── stable.po                     97.0% translated   44/45
     │   ├── structures.po                 40.0% translated  86/212
     │   ├── subinterpreters.po            18.0% translated   16/87
@@ -51,11 +52,12 @@
     │   ├── extending.po                  24.0% translated  56/226
     │   ├── newtypes.po                    6.0% translated   8/117
     │   └── newtypes_tutorial.po          99.0% translated 179/180
-    ├── faq/  92.55% done
+    ├── faq/  91.66% done
     │   ├── design.po                     99.0% translated 172/173
     │   ├── extending.po                  95.0% translated   58/61
+    │   ├── general.po                    97.0% translated   95/97
     │   ├── library.po                    97.0% translated 140/143
-    │   └── programming.po                90.0% translated 454/503
+    │   └── programming.po                89.0% translated 451/503
     ├── howto/  60.63% done
     │   ├── annotations.po                92.0% translated   50/54
     │   ├── argparse.po                   99.0% translated 144/145
@@ -84,7 +86,7 @@
     │   ├── unicode.po                    19.0% translated  28/145
     │   └── urllib2.po                    98.0% translated  99/101
     ├── installing/  100.00% done
-    ├── library/  54.16% done
+    ├── library/  54.15% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   97.0% translated 408/420
@@ -218,7 +220,7 @@
     │   ├── ssl.po                        10.0% translated  60/557
     │   ├── statistics.po                 99.0% translated 248/249
     │   ├── struct.po                     47.0% translated  98/205
-    │   ├── subprocess.po                 46.0% translated 146/314
+    │   ├── subprocess.po                 46.0% translated 145/314
     │   ├── symtable.po                    8.0% translated    6/73
     │   ├── sys.po                        96.0% translated 468/483
     │   ├── syslog.po                     80.0% translated   25/31
@@ -276,7 +278,7 @@
     │   ├── mac.po                        97.0% translated   93/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.72% done
+    └── whatsnew/  47.67% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -298,4 +300,4 @@
         ├── 3.7.po                        43.0% translated 247/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  25.0% translated 3874/14917
+        └── changelog.po                  25.0% translated 3874/14932
