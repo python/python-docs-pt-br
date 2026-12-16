@@ -1,5 +1,5 @@
-1 directory  57.55% done
-└── 3.14/  57.55% done
+1 directory  57.40% done
+└── 3.14/  57.40% done
     ├── glossary.po                       98.0% translated 499/507
     ├── sphinx.po                         98.0% translated 111/113
     ├── builtins/  99.02% done
@@ -58,9 +58,9 @@
     │   ├── general.po                    97.0% translated   95/97
     │   ├── library.po                    97.0% translated 140/143
     │   └── programming.po                89.0% translated 451/503
-    ├── howto/  60.63% done
+    ├── howto/  58.35% done
     │   ├── annotations.po                92.0% translated   50/54
-    │   ├── argparse.po                   99.0% translated 144/145
+    │   ├── argparse.po                   72.0% translated 106/146
     │   ├── asyncio.po                     3.0% translated   4/105
     │   ├── cporting.po                   80.0% translated     4/5
     │   ├── curses.po                     87.0% translated 107/122
@@ -93,7 +93,7 @@
     │   ├── array.po                      89.0% translated   80/89
     │   ├── ast.po                        99.0% translated 337/339
     │   ├── asyncio-dev.po                60.0% translated   51/84
-    │   ├── asyncio-eventloop.po          70.0% translated 301/428
+    │   ├── asyncio-eventloop.po          70.0% translated 301/429
     │   ├── asyncio-extending.po          88.0% translated   24/27
     │   ├── asyncio-future.po             25.0% translated   17/66
     │   ├── asyncio-graph.po              84.0% translated   27/32
@@ -102,7 +102,7 @@
     │   ├── asyncio-policy.po             16.0% translated    6/36
     │   ├── asyncio-protocol.po           13.0% translated  26/194
     │   ├── asyncio-runner.po              9.0% translated    4/41
-    │   ├── asyncio-stream.po             66.0% translated  71/106
+    │   ├── asyncio-stream.po             66.0% translated  71/107
     │   ├── asyncio-subprocess.po         96.0% translated   77/80
     │   ├── asyncio-sync.po               12.0% translated  12/100
     │   ├── asyncio-task.po               60.0% translated 169/280
@@ -278,7 +278,7 @@
     │   ├── mac.po                        97.0% translated   93/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.67% done
+    └── whatsnew/  47.64% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -300,4 +300,4 @@
         ├── 3.7.po                        43.0% translated 247/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  25.0% translated 3874/14932
+        └── changelog.po                  25.0% translated 3874/14946
