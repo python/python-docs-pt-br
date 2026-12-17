@@ -1,5 +1,5 @@
-1 directory  67.39% done
-└── 3.12/  67.39% done
+1 directory  67.43% done
+└── 3.12/  67.43% done
     ├── c-api/  54.24% done
     │   ├── exceptions.po                 68.0% translated 251/366
     │   ├── frame.po                      80.0% translated   29/36
@@ -37,7 +37,7 @@
     │   ├── sorting.po                    66.0% translated   50/75
     │   └── unicode.po                    20.0% translated  30/145
     ├── installing/  100.00% done
-    ├── library/  61.58% done
+    ├── library/  61.63% done
     │   ├── 2to3.po                       91.0% translated 121/132
     │   ├── array.po                      95.0% translated   80/84
     │   ├── ast.po                        83.0% translated 255/306
@@ -157,8 +157,7 @@
     │   ├── xml.sax.handler.po            19.0% translated  20/103
     │   ├── xml.sax.po                     6.0% translated    2/32
     │   ├── xml.sax.reader.po              2.0% translated    2/75
-    │   ├── xmlrpc.client.po              48.0% translated  55/113
-    │   └── zoneinfo.po                   50.0% translated   42/83
+    │   └── xmlrpc.client.po              48.0% translated  55/113
     ├── reference/  100.00% done
     ├── tutorial/  100.00% done
     ├── using/  99.35% done
