@@ -229,7 +229,6 @@
     │   ├── test.po                       27.0% translated 103/381
     │   ├── textwrap.po                   98.0% translated   57/58
     │   ├── threading.po                  13.0% translated  39/284
-    │   ├── time.po                       99.0% translated 278/279
     │   ├── tkinter.dnd.po                45.0% translated    9/20
     │   ├── tkinter.messagebox.po         93.0% translated   40/43
     │   ├── tkinter.po                    25.0% translated 313/1242
