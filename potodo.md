@@ -1,5 +1,5 @@
-1 directory  55.45% done
-└── 3.15/  55.45% done
+1 directory  55.55% done
+└── 3.15/  55.55% done
     ├── glossary.po                       98.0% translated 500/509
     ├── builtins/  97.21% done
     │   └── stdtypes.po                   96.0% translated 1640/1693
@@ -92,7 +92,7 @@
     │   ├── unicode.po                    18.0% translated  26/143
     │   └── urllib2.po                    97.0% translated   97/99
     ├── installing/  100.00% done
-    ├── library/  51.83% done
+    ├── library/  52.09% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   96.0% translated 419/432
