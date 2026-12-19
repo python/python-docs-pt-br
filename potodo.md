@@ -1,5 +1,5 @@
-1 directory  59.05% done
-└── 3.13/  59.05% done
+1 directory  59.01% done
+└── 3.13/  59.01% done
     ├── builtins/  99.75% done
     │   └── stdtypes.po                   99.0% translated 1444/1446
     ├── c-api/  53.81% done
@@ -193,9 +193,11 @@
     │   ├── configure.po                  99.0% translated 406/407
     │   ├── mac.po                        97.0% translated   94/96
     │   └── windows.po                    99.0% translated 387/389
-    └── whatsnew/  45.31% done
+    └── whatsnew/  45.89% done
         ├── 2.3.po                        83.0% translated 325/387
+        ├── 2.4.po                        60.0% translated 194/319
         ├── 2.5.po                        66.0% translated 301/452
+        ├── 2.6.po                        64.0% translated 404/626
         ├── 3.0.po                        90.0% translated 192/212
         ├── 3.1.po                        86.0% translated 114/132
         ├── 3.11.po                       99.0% translated 775/776
