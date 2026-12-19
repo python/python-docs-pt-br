@@ -1,8 +1,8 @@
-1 directory  57.33% done
-└── 3.14/  57.33% done
+1 directory  57.30% done
+└── 3.14/  57.30% done
     ├── glossary.po                       98.0% translated 500/507
-    ├── builtins/  99.02% done
-    │   └── stdtypes.po                   98.0% translated 1572/1595
+    ├── builtins/  98.59% done
+    │   └── stdtypes.po                   98.0% translated 1567/1594
     ├── c-api/  51.65% done
     │   ├── bool.po                       81.0% translated    9/11
     │   ├── bytes.po                      93.0% translated   73/78
@@ -85,7 +85,7 @@
     │   ├── unicode.po                    19.0% translated  28/145
     │   └── urllib2.po                    98.0% translated  99/101
     ├── installing/  100.00% done
-    ├── library/  54.08% done
+    ├── library/  54.06% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   97.0% translated 408/420
@@ -219,7 +219,7 @@
     │   ├── ssl.po                        10.0% translated  60/558
     │   ├── statistics.po                 99.0% translated 248/249
     │   ├── struct.po                     47.0% translated  98/205
-    │   ├── subprocess.po                 45.0% translated 144/315
+    │   ├── subprocess.po                 45.0% translated 142/314
     │   ├── symtable.po                    8.0% translated    6/73
     │   ├── sys.po                        95.0% translated 460/483
     │   ├── syslog.po                     80.0% translated   25/31
@@ -264,10 +264,10 @@
     │   ├── zipfile.po                    96.0% translated 209/216
     │   ├── zlib.po                       98.0% translated   95/96
     │   └── zoneinfo.po                   44.0% translated   37/84
-    ├── reference/  93.43% done
+    ├── reference/  93.37% done
     │   ├── datamodel.po                  96.0% translated 884/914
     │   ├── expressions.po                88.0% translated 531/597
-    │   ├── lexical_analysis.po           97.0% translated 462/475
+    │   ├── lexical_analysis.po           97.0% translated 461/475
     │   └── simple_stmts.po               96.0% translated 281/291
     ├── tutorial/  99.94% done
     │   └── stdlib2.po                    98.0% translated   64/65
@@ -278,7 +278,7 @@
     │   ├── mac.po                        97.0% translated   93/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.60% done
+    └── whatsnew/  47.57% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -300,4 +300,4 @@
         ├── 3.7.po                        43.0% translated 247/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  25.0% translated 3874/14964
+        └── changelog.po                  25.0% translated 3874/14976

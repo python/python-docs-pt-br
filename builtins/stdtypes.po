@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Python 3.14\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 04:04+0000\n"
+"POT-Creation-Date: 2026-12-19 18:47+0000\n"
 "PO-Revision-Date: 2026-09-13 18:06+0000\n"
 "Last-Translator: Adorilson Bezerra <adorilson@gmail.com>, 2026\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/python-doc/"
@@ -11570,33 +11570,20 @@ msgstr "Limitação de comprimento de string na conversão para inteiro"
 
 #: ../../builtins/stdtypes.rst:6513
 msgid ""
-"CPython has a global limit for converting between :class:`int` "
+"Python has a global limit for converting between :class:`int` "
 "and :class:`str` to mitigate denial of service attacks. This limit *only* "
 "applies to decimal or other non-power-of-two number bases. Hexadecimal, "
-"octal, and binary conversions are unlimited. The limit can be configured."
+"octal, and binary conversions are unlimited. The limit :ref:`can be "
+"configured <configuring-the-intlen-limit>`."
 msgstr ""
-"CPython tem um limite global para conversão entre :class:`int` "
-"e :class:`str` para mitigar ataques de negação de serviço. Esse limite "
-"*somente* se aplica a bases numéricas decimais ou outras que não sejam "
-"potência de dois. As conversões hexadecimais, octais e binárias são "
-"ilimitadas. O limite pode ser configurado."
 
-#: ../../builtins/stdtypes.rst:6518
+#: ../../builtins/stdtypes.rst:6520
 msgid ""
 "The :class:`int` type in CPython is an arbitrary length number stored in "
-"binary form (commonly known as a \"bignum\"). There exists no algorithm that "
-"can convert a string to a binary integer or a binary integer to a string in "
-"linear time, *unless* the base is a power of 2. Even the best known "
-"algorithms for base 10 have sub-quadratic complexity. Converting a large "
-"value such as ``int('1' * 500_000)`` can take over a second on a fast CPU."
+"binary form (commonly known as a \"bignum\").  CPython's algorithms can't "
+"convert a string to a binary integer or a binary integer to a string in "
+"quasilinear time, *unless* the base is a power of 2."
 msgstr ""
-"O tipo :class:`int` no CPython é um número de comprimento arbitrário "
-"armazenado em formato binário (comumente conhecido como \"bignum\"). Não "
-"existe nenhum algoritmo que possa converter uma string em um inteiro binário "
-"ou um inteiro binário em uma string em tempo linear, *a menos que* a base "
-"seja uma potência de 2. Mesmo os algoritmos mais conhecidos para a base 10 "
-"têm complexidade subquadrática. Converter um valor grande como ``int('1' * "
-"500_000)`` pode levar mais de um segundo em uma CPU rápida."
 
 #: ../../builtins/stdtypes.rst:6525
 msgid ""
@@ -11631,7 +11618,8 @@ msgstr ""
 #: ../../builtins/stdtypes.rst:6536
 msgid ""
 ">>> import sys\n"
-">>> sys.set_int_max_str_digits(4300)  # Illustrative, this is the default.\n"
+">>> sys.set_int_max_str_digits(4300)  # Illustrative, the default for "
+"CPython.\n"
 ">>> _ = int('2' * 5432)\n"
 "Traceback (most recent call last):\n"
 "...\n"
@@ -11651,29 +11639,8 @@ msgid ""
 "7144\n"
 ">>> assert int(hex(i_squared), base=16) == i*i  # Hexadecimal is unlimited."
 msgstr ""
-">>> import sys\n"
-">>> sys.set_int_max_str_digits(4300)  # Illustrativo, este é o padrão.\n"
-">>> _ = int('2' * 5432)\n"
-"Traceback (most recent call last):\n"
-"...\n"
-"ValueError: Exceeds the limit (4300 digits) for integer string conversion: "
-"value has 5432 digits; use sys.set_int_max_str_digits() to increase the "
-"limit\n"
-">>> i = int('2' * 4300)\n"
-">>> len(str(i))\n"
-"4300\n"
-">>> i_squared = i*i\n"
-">>> len(str(i_squared))\n"
-"Traceback (most recent call last):\n"
-"...\n"
-"ValueError: Exceeds the limit (4300 digits) for integer string conversion; "
-"use sys.set_int_max_str_digits() to increase the limit\n"
-">>> len(hex(i_squared))\n"
-"7144\n"
-">>> assert int(hex(i_squared), base=16) == i*i  # Conversão envolvendo "
-"hexadecimais é ilimitada."
 
-#: ../../builtins/stdtypes.rst:6556
+#: ../../builtins/stdtypes.rst:6558
 msgid ""
 "The default limit is 4300 digits as provided "
 "in :data:`sys.int_info.default_max_str_digits <sys.int_info>`. The lowest "
@@ -11685,33 +11652,11 @@ msgstr ""
 "mínimo que pode ser configurado é de 640 dígitos conforme fornecido "
 "em :data:`sys.int_info.str_digits_check_threshold <sys.int_info>`."
 
-#: ../../builtins/stdtypes.rst:6561
-msgid "Verification:"
-msgstr "Verificação:"
-
-#: ../../builtins/stdtypes.rst:6563
-msgid ""
-">>> import sys\n"
-">>> assert sys.int_info.default_max_str_digits == 4300, sys.int_info\n"
-">>> assert sys.int_info.str_digits_check_threshold == 640, sys.int_info\n"
-">>> msg = int('578966293710682886880994035146873798396722250538762761564'\n"
-"...           '9252925514383915483333812743580549779436104706260696366600'\n"
-"...           '571186405732').to_bytes(53, 'big')\n"
-"..."
-msgstr ""
-">>> import sys\n"
-">>> assert sys.int_info.default_max_str_digits == 4300, sys.int_info\n"
-">>> assert sys.int_info.str_digits_check_threshold == 640, sys.int_info\n"
-">>> msg = int('578966293710682886880994035146873798396722250538762761564'\n"
-"...           '9252925514383915483333812743580549779436104706260696366600'\n"
-"...           '571186405732').to_bytes(53, 'big')\n"
-"..."
-
-#: ../../builtins/stdtypes.rst:6576
+#: ../../builtins/stdtypes.rst:6566
 msgid "Affected APIs"
 msgstr "APIs afetadas"
 
-#: ../../builtins/stdtypes.rst:6578
+#: ../../builtins/stdtypes.rst:6568
 msgid ""
 "The limitation only applies to potentially slow conversions "
 "between :class:`int` and :class:`str` or :class:`bytes`:"
@@ -11719,24 +11664,24 @@ msgstr ""
 "A limitação só se aplica a conversões potencialmente lentas "
 "entre :class:`int` e :class:`str` ou :class:`bytes`:"
 
-#: ../../builtins/stdtypes.rst:6581
+#: ../../builtins/stdtypes.rst:6571
 msgid "``int(string)`` with default base 10."
 msgstr "``int(string)`` com padrão sendo base 10."
 
-#: ../../builtins/stdtypes.rst:6582
+#: ../../builtins/stdtypes.rst:6572
 msgid "``int(string, base)`` for all bases that are not a power of 2."
 msgstr ""
 "``int(string, base)`` para todas as bases que não são uma potência de 2."
 
-#: ../../builtins/stdtypes.rst:6583
+#: ../../builtins/stdtypes.rst:6573
 msgid "``str(integer)``."
 msgstr "``str(integer)``."
 
-#: ../../builtins/stdtypes.rst:6584
+#: ../../builtins/stdtypes.rst:6574
 msgid "``repr(integer)``."
 msgstr "``repr(integer)``."
 
-#: ../../builtins/stdtypes.rst:6585
+#: ../../builtins/stdtypes.rst:6575
 msgid ""
 "any other string conversion to base 10, for example ``f\"{integer}\"``, "
 "``\"{}\".format(integer)``, or ``b\"%d\" % integer``."
@@ -11744,39 +11689,45 @@ msgstr ""
 "qualquer outra conversão de string para base 10 como, por exemplo, "
 "``f\"{integer}\"``, ``\"{}\".format(integer)`` ou ``b\"%d\" % integer``."
 
-#: ../../builtins/stdtypes.rst:6588
+#: ../../builtins/stdtypes.rst:6577
+msgid ""
+":func:`exec`, :func:`eval` and :func:`compile`, where it limits the length "
+"of decimal integer literals."
+msgstr ""
+
+#: ../../builtins/stdtypes.rst:6580
 msgid "The limitations do not apply to functions with a linear algorithm:"
 msgstr "As limitações não se aplicam a funções com um algoritmo linear:"
 
-#: ../../builtins/stdtypes.rst:6590
+#: ../../builtins/stdtypes.rst:6582
 msgid "``int(string, base)`` with base 2, 4, 8, 16, or 32."
 msgstr "``int(string, base)`` com base 2, 4, 8, 16 ou 32."
 
-#: ../../builtins/stdtypes.rst:6591
+#: ../../builtins/stdtypes.rst:6583
 msgid ":func:`int.from_bytes` and :func:`int.to_bytes`."
 msgstr ":func:`int.from_bytes` e :func:`int.to_bytes`."
 
-#: ../../builtins/stdtypes.rst:6592
+#: ../../builtins/stdtypes.rst:6584
 msgid ":func:`hex`, :func:`oct`, :func:`bin`."
 msgstr ":func:`hex`, :func:`oct`, :func:`bin`."
 
-#: ../../builtins/stdtypes.rst:6593
+#: ../../builtins/stdtypes.rst:6585
 msgid ":ref:`formatspec` for hex, octal, and binary numbers."
 msgstr ":ref:`formatspec` para números hexa, octal e binários"
 
-#: ../../builtins/stdtypes.rst:6594
+#: ../../builtins/stdtypes.rst:6586
 msgid ":class:`str` to :class:`float`."
 msgstr ":class:`str` para :class:`float`."
 
-#: ../../builtins/stdtypes.rst:6595
+#: ../../builtins/stdtypes.rst:6587
 msgid ":class:`str` to :class:`decimal.Decimal`."
 msgstr ":class:`str` para :class:`decimal.Decimal`."
 
-#: ../../builtins/stdtypes.rst:6598
+#: ../../builtins/stdtypes.rst:6592
 msgid "Configuring the limit"
 msgstr "Configurando o limiter"
 
-#: ../../builtins/stdtypes.rst:6600
+#: ../../builtins/stdtypes.rst:6594
 msgid ""
 "Before Python starts up you can use an environment variable or an "
 "interpreter command line flag to configure the limit:"
@@ -11784,7 +11735,7 @@ msgstr ""
 "Antes de iniciar o Python, você pode usar uma variável de ambiente ou um "
 "sinalizador de linha de comando do interpretador para configurar o limite:"
 
-#: ../../builtins/stdtypes.rst:6603
+#: ../../builtins/stdtypes.rst:6597
 msgid ""
 ":envvar:`PYTHONINTMAXSTRDIGITS`, e.g. ``PYTHONINTMAXSTRDIGITS=640 python3`` "
 "to set the limit to 640 or ``PYTHONINTMAXSTRDIGITS=0 python3`` to disable "
@@ -11794,7 +11745,7 @@ msgstr ""
 "python3`` para definir o limite para 640 ou ``PYTHONINTMAXSTRDIGITS=0 "
 "python3`` para desabilitar a limitação."
 
-#: ../../builtins/stdtypes.rst:6606
+#: ../../builtins/stdtypes.rst:6600
 msgid ""
 ":option:`-X int_max_str_digits <-X>`, e.g. ``python3 -X "
 "int_max_str_digits=640``"
@@ -11802,7 +11753,7 @@ msgstr ""
 ":option:`-X int_max_str_digits <-X>`, por exemplo ``python3 -X "
 "int_max_str_digits=640``"
 
-#: ../../builtins/stdtypes.rst:6608
+#: ../../builtins/stdtypes.rst:6602
 msgid ""
 ":data:`sys.flags.int_max_str_digits` contains the value "
 "of :envvar:`PYTHONINTMAXSTRDIGITS` or :option:`-X int_max_str_digits <-X>`. "
@@ -11818,7 +11769,7 @@ msgstr ""
 "portanto, um valor de :data:`sys.int_info.default_max_str_digits` foi usado "
 "durante a inicialização."
 
-#: ../../builtins/stdtypes.rst:6614
+#: ../../builtins/stdtypes.rst:6608
 msgid ""
 "From code, you can inspect the current limit and set a new one using "
 "these :mod:`sys` APIs:"
@@ -11826,7 +11777,7 @@ msgstr ""
 "A partir do código, você pode inspecionar o limite atual e definir um novo "
 "usando estas APIs :mod:`sys`:"
 
-#: ../../builtins/stdtypes.rst:6617
+#: ../../builtins/stdtypes.rst:6611
 msgid ""
 ":func:`sys.get_int_max_str_digits` and :func:`sys.set_int_max_str_digits` "
 "are a getter and setter for the interpreter-wide limit. Subinterpreters have "
@@ -11836,7 +11787,7 @@ msgstr ""
 "um getter e um setter para o limite de todo o interpretador. Os "
 "subinterpretadores têm seu próprio limite."
 
-#: ../../builtins/stdtypes.rst:6621
+#: ../../builtins/stdtypes.rst:6615
 msgid ""
 "Information about the default and minimum can be found "
 "in :data:`sys.int_info`:"
@@ -11844,7 +11795,7 @@ msgstr ""
 "Informações sobre o padrão e o mínimo podem ser encontradas "
 "em :data:`sys.int_info`:"
 
-#: ../../builtins/stdtypes.rst:6623
+#: ../../builtins/stdtypes.rst:6617
 msgid ""
 ":data:`sys.int_info.default_max_str_digits <sys.int_info>` is the compiled-"
 "in default limit."
@@ -11852,7 +11803,7 @@ msgstr ""
 ":data:`sys.int_info.default_max_str_digits <sys.int_info>` é o limite padrão "
 "compilado."
 
-#: ../../builtins/stdtypes.rst:6625
+#: ../../builtins/stdtypes.rst:6619
 msgid ""
 ":data:`sys.int_info.str_digits_check_threshold <sys.int_info>` is the lowest "
 "accepted value for the limit (other than 0 which disables it)."
@@ -11860,7 +11811,7 @@ msgstr ""
 ":data:`sys.int_info.str_digits_check_threshold <sys.int_info>` é o menor "
 "valor aceito para o limite (diferente de 0 que o desabilita)."
 
-#: ../../builtins/stdtypes.rst:6632
+#: ../../builtins/stdtypes.rst:6626
 msgid ""
 "Setting a low limit *can* lead to problems. While rare, code exists that "
 "contains integer constants in decimal in their source that exceed the "
@@ -11881,7 +11832,7 @@ msgstr ""
 "para source que contém tais constantes grandes é convertê-las para a forma "
 "hexadecimal ``0x``, pois não há limite."
 
-#: ../../builtins/stdtypes.rst:6641
+#: ../../builtins/stdtypes.rst:6635
 msgid ""
 "Test your application thoroughly if you use a low limit. Ensure your tests "
 "run with the limit set early via the environment or flag so that it applies "
@@ -11894,11 +11845,11 @@ msgstr ""
 "inicialização e até mesmo durante qualquer etapa de instalação que possa "
 "invocar o Python para pré-compilar fontes ``.py`` para arquivos ``.pyc``."
 
-#: ../../builtins/stdtypes.rst:6647
+#: ../../builtins/stdtypes.rst:6641
 msgid "Recommended configuration"
 msgstr "Configuração recomendada"
 
-#: ../../builtins/stdtypes.rst:6649
+#: ../../builtins/stdtypes.rst:6643
 msgid ""
 "The default :data:`sys.int_info.default_max_str_digits` is expected to be "
 "reasonable for most applications. If your application requires a different "
@@ -11911,11 +11862,11 @@ msgstr ""
 "agnóstico de versão Python, pois essas APIs foram adicionadas em lançamentos "
 "de patch de segurança em versões anteriores a 3.12."
 
-#: ../../builtins/stdtypes.rst:6654
+#: ../../builtins/stdtypes.rst:6648
 msgid "Example::"
 msgstr "Exemplo::"
 
-#: ../../builtins/stdtypes.rst:6656
+#: ../../builtins/stdtypes.rst:6650
 msgid ""
 ">>> import sys\n"
 ">>> if hasattr(sys, \"set_int_max_str_digits\"):\n"
@@ -11937,15 +11888,15 @@ msgstr ""
 "...     elif current_limit < lower_bound:\n"
 "...         sys.set_int_max_str_digits(lower_bound)"
 
-#: ../../builtins/stdtypes.rst:6666
+#: ../../builtins/stdtypes.rst:6660
 msgid "If you need to disable it entirely, set it to ``0``."
 msgstr "Se você precisar desativá-lo totalmente, defina-o como ``0``."
 
-#: ../../builtins/stdtypes.rst:6670
+#: ../../builtins/stdtypes.rst:6664
 msgid "Footnotes"
 msgstr "Notas de rodapé"
 
-#: ../../builtins/stdtypes.rst:6671
+#: ../../builtins/stdtypes.rst:6665
 msgid ""
 "Additional information on these special methods may be found in the Python "
 "Reference Manual (:ref:`customization`)."
@@ -11954,7 +11905,7 @@ msgstr ""
 "no Manual de Referência do Python (:ref:`Customização básica "
 "<customization>`)."
 
-#: ../../builtins/stdtypes.rst:6674
+#: ../../builtins/stdtypes.rst:6668
 msgid ""
 "As a consequence, the list ``[1, 2]`` is considered equal to ``[1.0, 2.0]``, "
 "and similarly for tuples."
@@ -11962,13 +11913,13 @@ msgstr ""
 "Como uma consequência, a lista ``[1, 2]`` é considerada igual a ``[1.0, "
 "2.0]``, e similarmente para tuplas."
 
-#: ../../builtins/stdtypes.rst:6677
+#: ../../builtins/stdtypes.rst:6671
 msgid "They must have since the parser can't tell the type of the operands."
 msgstr ""
 "Eles precisam ter, já que o analisador sintático não consegue dizer o tipo "
 "dos operandos."
 
-#: ../../builtins/stdtypes.rst:6679
+#: ../../builtins/stdtypes.rst:6673
 msgid ""
 "Cased characters are those with general category property being one of "
 "\"Lu\" (Letter, uppercase), \"Ll\" (Letter, lowercase), or \"Lt\" (Letter, "
@@ -11978,7 +11929,7 @@ msgstr ""
 "de categoria geral igual a \"Lu\" (Letra, maiúscula), \"Ll\" (Letra, "
 "minúscula), ou \"Lt\" (Letra, em formato de título)."
 
-#: ../../builtins/stdtypes.rst:6682
+#: ../../builtins/stdtypes.rst:6676
 msgid ""
 "To format only a tuple you should therefore provide a singleton tuple whose "
 "only element is the tuple to be formatted."
