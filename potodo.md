@@ -1,8 +1,8 @@
-1 directory  55.55% done
-└── 3.15/  55.55% done
+1 directory  55.51% done
+└── 3.15/  55.51% done
     ├── glossary.po                       98.0% translated 500/509
-    ├── builtins/  97.21% done
-    │   └── stdtypes.po                   96.0% translated 1640/1693
+    ├── builtins/  96.80% done
+    │   └── stdtypes.po                   96.0% translated 1635/1692
     ├── c-api/  45.86% done
     │   ├── bool.po                       81.0% translated    9/11
     │   ├── buffer.po                     99.0% translated 119/120
@@ -92,7 +92,7 @@
     │   ├── unicode.po                    18.0% translated  26/143
     │   └── urllib2.po                    97.0% translated   97/99
     ├── installing/  100.00% done
-    ├── library/  52.09% done
+    ├── library/  52.07% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   96.0% translated 419/432
@@ -234,7 +234,7 @@
     │   ├── ssl.po                        10.0% translated  60/577
     │   ├── statistics.po                 99.0% translated 247/248
     │   ├── struct.po                     46.0% translated  95/206
-    │   ├── subprocess.po                 44.0% translated 144/321
+    │   ├── subprocess.po                 44.0% translated 142/320
     │   ├── symtable.po                    9.0% translated    7/76
     │   ├── sys.po                        87.0% translated 457/521
     │   ├── sys_path_init.po              88.0% translated   24/27
@@ -251,7 +251,7 @@
     │   ├── tkinter.po                    25.0% translated 315/1254
     │   ├── tkinter.ttk.po                24.0% translated 118/476
     │   ├── tokenize.po                   67.0% translated   42/62
-    │   ├── tomllib.po                    98.0% translated   68/69
+    │   ├── tomllib.po                    97.0% translated   67/69
     │   ├── trace.po                      90.0% translated   39/43
     │   ├── traceback.po                   7.0% translated   9/117
     │   ├── tracemalloc.po                13.0% translated  21/156
@@ -284,11 +284,11 @@
     │   ├── zipfile.po                    96.0% translated 209/216
     │   ├── zlib.po                       91.0% translated  94/103
     │   └── zoneinfo.po                   44.0% translated   37/84
-    ├── reference/  86.07% done
+    ├── reference/  86.00% done
     │   ├── datamodel.po                  95.0% translated 873/916
     │   ├── expressions.po                69.0% translated 477/685
     │   ├── import.po                     98.0% translated 201/204
-    │   ├── lexical_analysis.po           97.0% translated 464/477
+    │   ├── lexical_analysis.po           97.0% translated 463/477
     │   └── simple_stmts.po               87.0% translated 273/313
     ├── tutorial/  99.94% done
     │   └── stdlib2.po                    98.0% translated   64/65
@@ -299,7 +299,7 @@
     │   ├── mac.po                        98.0% translated   95/96
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    79.0% translated 496/621
-    └── whatsnew/  47.77% done
+    └── whatsnew/  47.74% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -321,4 +321,4 @@
         ├── 3.7.po                        43.0% translated 247/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  25.0% translated 4025/16057
+        └── changelog.po                  25.0% translated 4025/16072
