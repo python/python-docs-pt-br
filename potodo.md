@@ -1,5 +1,5 @@
-1 directory  57.30% done
-└── 3.14/  57.30% done
+1 directory  57.20% done
+└── 3.14/  57.20% done
     ├── glossary.po                       98.0% translated 500/507
     ├── builtins/  98.59% done
     │   └── stdtypes.po                   98.0% translated 1567/1594
@@ -85,7 +85,7 @@
     │   ├── unicode.po                    19.0% translated  28/145
     │   └── urllib2.po                    98.0% translated  99/101
     ├── installing/  100.00% done
-    ├── library/  54.06% done
+    ├── library/  53.86% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   97.0% translated 408/420
@@ -196,7 +196,7 @@
     │   ├── os.path.po                    85.0% translated  96/112
     │   ├── os.po                         94.0% translated 1011/1074
     │   ├── pdb.po                        98.0% translated 177/179
-    │   ├── pickle.po                     97.0% translated 244/251
+    │   ├── pickle.po                     73.0% translated 192/261
     │   ├── platform.po                   98.0% translated   88/89
     │   ├── poplib.po                     37.0% translated   20/53
     │   ├── profile.po                    17.0% translated  32/181
@@ -206,6 +206,7 @@
     │   ├── re.po                         98.0% translated 440/448
     │   ├── runpy.po                      92.0% translated   37/40
     │   ├── secrets.po                    64.0% translated   25/39
+    │   ├── security_warnings.po          94.0% translated   16/17
     │   ├── select.po                     34.0% translated  72/209
     │   ├── selectors.po                  22.0% translated   13/58
     │   ├── shelve.po                     27.0% translated   11/40
@@ -219,7 +220,7 @@
     │   ├── ssl.po                        10.0% translated  60/558
     │   ├── statistics.po                 99.0% translated 248/249
     │   ├── struct.po                     47.0% translated  98/205
-    │   ├── subprocess.po                 45.0% translated 142/314
+    │   ├── subprocess.po                 43.0% translated 140/320
     │   ├── symtable.po                    8.0% translated    6/73
     │   ├── sys.po                        95.0% translated 460/483
     │   ├── syslog.po                     80.0% translated   25/31
@@ -269,8 +270,8 @@
     │   ├── expressions.po                88.0% translated 531/597
     │   ├── lexical_analysis.po           97.0% translated 461/475
     │   └── simple_stmts.po               96.0% translated 281/291
-    ├── tutorial/  99.94% done
-    │   └── stdlib2.po                    98.0% translated   64/65
+    ├── tutorial/  99.73% done
+    │   └── stdlib2.po                    95.0% translated   62/65
     ├── using/  83.67% done
     │   ├── cmdline.po                    98.0% translated 264/268
     │   ├── configure.po                  94.0% translated 439/463
@@ -278,7 +279,7 @@
     │   ├── mac.po                        97.0% translated   93/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.57% done
+    └── whatsnew/  47.54% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -291,7 +292,7 @@
         ├── 3.11.po                       99.0% translated 772/776
         ├── 3.12.po                       99.0% translated 848/851
         ├── 3.13.po                       99.0% translated 928/933
-        ├── 3.14.po                       99.0% translated 1059/1061
+        ├── 3.14.po                       99.0% translated 1060/1061
         ├── 3.2.po                        11.0% translated  66/576
         ├── 3.3.po                        19.0% translated 134/682
         ├── 3.4.po                        94.0% translated 490/517
@@ -300,4 +301,4 @@
         ├── 3.7.po                        43.0% translated 247/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  25.0% translated 3874/14976
+        └── changelog.po                  25.0% translated 3874/14990
