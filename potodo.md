@@ -1,5 +1,5 @@
-1 directory  57.20% done
-└── 3.14/  57.20% done
+1 directory  57.21% done
+└── 3.14/  57.21% done
     ├── glossary.po                       98.0% translated 500/507
     ├── builtins/  98.59% done
     │   └── stdtypes.po                   98.0% translated 1567/1594
@@ -57,7 +57,7 @@
     │   ├── general.po                    97.0% translated   95/97
     │   ├── library.po                    97.0% translated 140/143
     │   └── programming.po                89.0% translated 451/503
-    ├── howto/  58.35% done
+    ├── howto/  58.37% done
     │   ├── annotations.po                92.0% translated   50/54
     │   ├── argparse.po                   72.0% translated 106/146
     │   ├── asyncio.po                     3.0% translated   4/105
@@ -69,7 +69,6 @@
     │   ├── free-threading-python.po      67.0% translated   45/67
     │   ├── functional.po                 61.0% translated 154/251
     │   ├── gdb_helpers.po                98.0% translated   85/86
-    │   ├── index.po                      93.0% translated   28/30
     │   ├── instrumentation.po            75.0% translated   75/99
     │   ├── isolating-extensions.po       97.0% translated 131/134
     │   ├── logging-cookbook.po            9.0% translated  40/435
@@ -107,7 +106,7 @@
     │   ├── asyncio-task.po               60.0% translated 169/280
     │   ├── asyncio-threading.po           0.0% translated    0/21
     │   ├── asyncio-tools.po               4.0% translated    1/22
-    │   ├── asyncio.po                    80.0% translated   29/36
+    │   ├── asyncio.po                    83.0% translated   30/36
     │   ├── atexit.po                     47.0% translated   11/23
     │   ├── base64.po                     17.0% translated   14/78
     │   ├── bdb.po                        96.0% translated 115/119
@@ -279,13 +278,12 @@
     │   ├── mac.po                        97.0% translated   93/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.54% done
+    └── whatsnew/  47.56% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
         ├── 2.5.po                        66.0% translated 301/452
         ├── 2.6.po                        64.0% translated 403/626
-        ├── 2.7.po                        99.0% translated 497/498
         ├── 3.0.po                        90.0% translated 192/212
         ├── 3.1.po                        86.0% translated 114/132
         ├── 3.10.po                       99.0% translated 547/550
