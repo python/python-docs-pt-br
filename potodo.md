@@ -63,7 +63,7 @@
     │   ├── general.po                    97.0% translated   95/97
     │   ├── library.po                    97.0% translated 140/143
     │   └── programming.po                89.0% translated 450/503
-    ├── howto/  55.27% done
+    ├── howto/  55.29% done
     │   ├── abi3t-migration.po            18.0% translated  34/179
     │   ├── annotations.po                92.0% translated   48/52
     │   ├── argparse.po                   72.0% translated 104/144
@@ -76,7 +76,6 @@
     │   ├── free-threading-python.po      67.0% translated   45/67
     │   ├── functional.po                 60.0% translated 150/247
     │   ├── gdb_helpers.po                98.0% translated   85/86
-    │   ├── index.po                      93.0% translated   29/31
     │   ├── instrumentation.po            75.0% translated   72/96
     │   ├── isolating-extensions.po       97.0% translated 131/134
     │   ├── logging-cookbook.po            8.0% translated  38/433
@@ -115,7 +114,7 @@
     │   ├── asyncio-task.po               52.0% translated 165/313
     │   ├── asyncio-threading.po           0.0% translated    0/21
     │   ├── asyncio-tools.po               4.0% translated    1/23
-    │   ├── asyncio.po                    80.0% translated   29/36
+    │   ├── asyncio.po                    83.0% translated   30/36
     │   ├── atexit.po                     47.0% translated   11/23
     │   ├── base64.po                     14.0% translated   14/99
     │   ├── bdb.po                        95.0% translated 111/116
@@ -301,13 +300,12 @@
     │   ├── mac.po                        98.0% translated   95/96
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    79.0% translated 496/621
-    └── whatsnew/  47.73% done
+    └── whatsnew/  47.74% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
         ├── 2.5.po                        66.0% translated 300/452
         ├── 2.6.po                        64.0% translated 402/626
-        ├── 2.7.po                        99.0% translated 497/498
         ├── 3.0.po                        90.0% translated 191/212
         ├── 3.1.po                        86.0% translated 114/132
         ├── 3.10.po                       99.0% translated 547/550
