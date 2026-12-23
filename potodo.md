@@ -1,6 +1,6 @@
-1 directory  57.21% done
-└── 3.14/  57.21% done
-    ├── glossary.po                       98.0% translated 500/507
+1 directory  57.16% done
+└── 3.14/  57.16% done
+    ├── glossary.po                       98.0% translated 500/510
     ├── builtins/  98.59% done
     │   └── stdtypes.po                   98.0% translated 1567/1594
     ├── c-api/  51.65% done
@@ -84,7 +84,7 @@
     │   ├── unicode.po                    19.0% translated  28/145
     │   └── urllib2.po                    98.0% translated  99/101
     ├── installing/  100.00% done
-    ├── library/  53.86% done
+    ├── library/  53.78% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   97.0% translated 408/420
@@ -112,7 +112,7 @@
     │   ├── bdb.po                        96.0% translated 115/119
     │   ├── binascii.po                   55.0% translated   21/38
     │   ├── bisect.po                     88.0% translated   32/36
-    │   ├── calendar.po                   97.0% translated 114/117
+    │   ├── calendar.po                   89.0% translated 105/117
     │   ├── cgi.po                        75.0% translated     3/4
     │   ├── cgitb.po                      75.0% translated     3/4
     │   ├── cmd.po                        98.0% translated   50/51
@@ -182,7 +182,7 @@
     │   ├── logging.po                    28.0% translated 107/373
     │   ├── lzma.po                       77.0% translated  99/128
     │   ├── mailbox.po                     7.0% translated  22/308
-    │   ├── marshal.po                    60.0% translated   34/56
+    │   ├── marshal.po                    53.0% translated   33/62
     │   ├── mimetypes.po                  98.0% translated   67/68
     │   ├── mmap.po                       26.0% translated   19/71
     │   ├── msvcrt.po                     97.0% translated   46/47
@@ -226,7 +226,7 @@
     │   ├── tarfile.po                    54.0% translated 201/368
     │   ├── tempfile.po                    9.0% translated    9/93
     │   ├── termios.po                    83.0% translated   25/30
-    │   ├── test.po                       27.0% translated 103/381
+    │   ├── test.po                       26.0% translated 103/386
     │   ├── textwrap.po                   98.0% translated   57/58
     │   ├── threading.po                  13.0% translated  39/284
     │   ├── tkinter.dnd.po                45.0% translated    9/20
@@ -239,7 +239,7 @@
     │   ├── tracemalloc.po                13.0% translated  21/156
     │   ├── turtle.po                     66.0% translated 374/561
     │   ├── types.po                      98.0% translated 103/105
-    │   ├── typing.po                     94.0% translated 791/833
+    │   ├── typing.po                     94.0% translated 788/833
     │   ├── unicodedata.po                60.0% translated   26/43
     │   ├── unittest.mock-examples.po     10.0% translated  19/182
     │   ├── unittest.mock.po              22.0% translated 101/448
@@ -278,7 +278,7 @@
     │   ├── mac.po                        97.0% translated   93/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.56% done
+    └── whatsnew/  47.52% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -296,7 +296,7 @@
         ├── 3.4.po                        94.0% translated 490/517
         ├── 3.5.po                        22.0% translated 128/578
         ├── 3.6.po                        42.0% translated 233/544
-        ├── 3.7.po                        43.0% translated 247/568
+        ├── 3.7.po                        43.0% translated 246/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  25.0% translated 3874/14990
+        └── changelog.po                  25.0% translated 3875/15007
