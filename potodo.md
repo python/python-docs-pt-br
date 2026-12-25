@@ -1,6 +1,6 @@
-1 directory  55.35% done
-└── 3.15/  55.35% done
-    ├── glossary.po                       97.0% translated 500/512
+1 directory  55.36% done
+└── 3.15/  55.36% done
+    ├── glossary.po                       99.0% translated 507/512
     ├── builtins/  96.80% done
     │   └── stdtypes.po                   96.0% translated 1635/1692
     ├── c-api/  45.86% done
@@ -300,7 +300,7 @@
     │   ├── mac.po                        98.0% translated   95/96
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    79.0% translated 496/621
-    └── whatsnew/  47.71% done
+    └── whatsnew/  47.69% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -320,4 +320,4 @@
         ├── 3.7.po                        43.0% translated 246/568
         ├── 3.8.po                        99.0% translated 511/513
         ├── 3.9.po                        99.0% translated 379/380
-        └── changelog.po                  25.0% translated 4026/16101
+        └── changelog.po                  24.0% translated 4026/16111
