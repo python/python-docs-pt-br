@@ -278,7 +278,7 @@
     │   ├── mac.po                        97.0% translated   93/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.50% done
+    └── whatsnew/  47.51% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -298,5 +298,4 @@
         ├── 3.6.po                        42.0% translated 233/544
         ├── 3.7.po                        43.0% translated 246/568
         ├── 3.8.po                        99.0% translated 511/513
-        ├── 3.9.po                        99.0% translated 379/380
         └── changelog.po                  25.0% translated 3875/15016
