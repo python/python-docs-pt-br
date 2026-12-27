@@ -1,5 +1,5 @@
-1 directory  57.16% done
-└── 3.14/  57.16% done
+1 directory  57.15% done
+└── 3.14/  57.15% done
     ├── glossary.po                       99.0% translated 505/510
     ├── builtins/  98.59% done
     │   └── stdtypes.po                   98.0% translated 1567/1594
@@ -57,7 +57,7 @@
     │   ├── general.po                    97.0% translated   95/97
     │   ├── library.po                    97.0% translated 140/143
     │   └── programming.po                89.0% translated 451/503
-    ├── howto/  58.37% done
+    ├── howto/  58.36% done
     │   ├── annotations.po                92.0% translated   50/54
     │   ├── argparse.po                   72.0% translated 106/146
     │   ├── asyncio.po                     3.0% translated   4/105
@@ -69,6 +69,7 @@
     │   ├── free-threading-python.po      67.0% translated   45/67
     │   ├── functional.po                 61.0% translated 154/251
     │   ├── gdb_helpers.po                98.0% translated   85/86
+    │   ├── index.po                      96.0% translated   30/31
     │   ├── instrumentation.po            75.0% translated   75/99
     │   ├── isolating-extensions.po       97.0% translated 131/134
     │   ├── logging-cookbook.po            9.0% translated  40/435
@@ -134,7 +135,6 @@
     │   ├── dataclasses.po                43.0% translated  70/162
     │   ├── datetime.po                   86.0% translated 567/654
     │   ├── dbm.po                        71.0% translated  89/125
-    │   ├── decimal.po                    99.0% translated 385/386
     │   ├── dialog.po                     54.0% translated   37/68
     │   ├── difflib.po                    10.0% translated  15/150
     │   ├── dis.po                        55.0% translated 232/415
@@ -210,7 +210,7 @@
     │   ├── selectors.po                  22.0% translated   13/58
     │   ├── shelve.po                     27.0% translated   11/40
     │   ├── shlex.po                       3.0% translated    3/77
-    │   ├── shutil.po                     95.0% translated 187/195
+    │   ├── shutil.po                     95.0% translated 186/195
     │   ├── signal.po                     93.0% translated 134/143
     │   ├── site.po                       82.0% translated   52/63
     │   ├── smtplib.po                    29.0% translated  36/124
@@ -278,7 +278,7 @@
     │   ├── mac.po                        97.0% translated   93/95
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    80.0% translated 500/620
-    └── whatsnew/  47.51% done
+    └── whatsnew/  47.50% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -298,4 +298,4 @@
         ├── 3.6.po                        42.0% translated 233/544
         ├── 3.7.po                        43.0% translated 246/568
         ├── 3.8.po                        99.0% translated 511/513
-        └── changelog.po                  25.0% translated 3875/15016
+        └── changelog.po                  25.0% translated 3875/15023
