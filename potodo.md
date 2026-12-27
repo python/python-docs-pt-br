@@ -1,5 +1,5 @@
-1 directory  55.36% done
-└── 3.15/  55.36% done
+1 directory  55.35% done
+└── 3.15/  55.35% done
     ├── glossary.po                       99.0% translated 507/512
     ├── builtins/  96.80% done
     │   └── stdtypes.po                   96.0% translated 1635/1692
@@ -64,7 +64,7 @@
     │   ├── library.po                    97.0% translated 140/143
     │   └── programming.po                89.0% translated 450/503
     ├── howto/  55.29% done
-    │   ├── abi3t-migration.po            18.0% translated  34/179
+    │   ├── abi3t-migration.po            19.0% translated  35/179
     │   ├── annotations.po                92.0% translated   48/52
     │   ├── argparse.po                   72.0% translated 104/144
     │   ├── asyncio.po                     3.0% translated   4/105
@@ -76,6 +76,7 @@
     │   ├── free-threading-python.po      67.0% translated   45/67
     │   ├── functional.po                 60.0% translated 150/247
     │   ├── gdb_helpers.po                98.0% translated   85/86
+    │   ├── index.po                      96.0% translated   31/32
     │   ├── instrumentation.po            75.0% translated   72/96
     │   ├── isolating-extensions.po       97.0% translated 131/134
     │   ├── logging-cookbook.po            8.0% translated  38/433
@@ -91,7 +92,7 @@
     │   ├── unicode.po                    18.0% translated  26/143
     │   └── urllib2.po                    97.0% translated   97/99
     ├── installing/  100.00% done
-    ├── library/  51.73% done
+    ├── library/  51.72% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   96.0% translated 419/432
@@ -142,7 +143,6 @@
     │   ├── dataclasses.po                41.0% translated  69/165
     │   ├── datetime.po                   81.0% translated 562/693
     │   ├── dbm.po                        66.0% translated  88/132
-    │   ├── decimal.po                    99.0% translated 386/387
     │   ├── dialog.po                     54.0% translated   37/68
     │   ├── difflib.po                    10.0% translated  16/152
     │   ├── dis.po                        53.0% translated 226/425
@@ -226,7 +226,7 @@
     │   ├── selectors.po                  22.0% translated   13/58
     │   ├── shelve.po                     23.0% translated   12/52
     │   ├── shlex.po                       3.0% translated    3/77
-    │   ├── shutil.po                     92.0% translated 182/196
+    │   ├── shutil.po                     92.0% translated 181/196
     │   ├── signal.po                     91.0% translated 132/145
     │   ├── site.po                       43.0% translated  46/106
     │   ├── smtplib.po                    27.0% translated  36/131
@@ -236,6 +236,7 @@
     │   ├── statistics.po                 99.0% translated 247/248
     │   ├── struct.po                     46.0% translated  95/206
     │   ├── subprocess.po                 42.0% translated 140/326
+    │   ├── superseded.po                 50.0% translated     2/4
     │   ├── symtable.po                    9.0% translated    7/76
     │   ├── sys.po                        87.0% translated 457/521
     │   ├── sys_path_init.po              88.0% translated   24/27
@@ -300,7 +301,7 @@
     │   ├── mac.po                        98.0% translated   95/96
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    79.0% translated 496/621
-    └── whatsnew/  47.70% done
+    └── whatsnew/  47.68% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -319,4 +320,4 @@
         ├── 3.6.po                        42.0% translated 233/544
         ├── 3.7.po                        43.0% translated 246/568
         ├── 3.8.po                        99.0% translated 511/513
-        └── changelog.po                  24.0% translated 4026/16111
+        └── changelog.po                  24.0% translated 4026/16118
