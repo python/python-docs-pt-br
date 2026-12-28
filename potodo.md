@@ -1,5 +1,5 @@
-1 directory  57.15% done
-└── 3.14/  57.15% done
+1 directory  57.16% done
+└── 3.14/  57.16% done
     ├── glossary.po                       99.0% translated 505/510
     ├── builtins/  98.59% done
     │   └── stdtypes.po                   98.0% translated 1567/1594
@@ -85,7 +85,7 @@
     │   ├── unicode.po                    19.0% translated  28/145
     │   └── urllib2.po                    98.0% translated  99/101
     ├── installing/  100.00% done
-    ├── library/  53.78% done
+    ├── library/  53.79% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   97.0% translated 408/420
@@ -168,7 +168,6 @@
     │   ├── http.client.po                37.0% translated  44/118
     │   ├── http.cookiejar.po              4.0% translated   7/159
     │   ├── http.cookies.po               12.0% translated    7/55
-    │   ├── http.po                       99.0% translated 246/247
     │   ├── http.server.po                11.0% translated  16/141
     │   ├── imaplib.po                    10.0% translated  14/137
     │   ├── importlib.po                  72.0% translated 206/284
