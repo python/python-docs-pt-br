@@ -176,7 +176,6 @@
     │   ├── http.client.po                36.0% translated  44/120
     │   ├── http.cookiejar.po              4.0% translated   7/159
     │   ├── http.cookies.po               12.0% translated    7/57
-    │   ├── http.po                       99.0% translated 246/247
     │   ├── http.server.po                11.0% translated  16/135
     │   ├── imaplib.po                    10.0% translated  14/138
     │   ├── importlib.metadata.po         71.0% translated 106/149
