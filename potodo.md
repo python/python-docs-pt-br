@@ -1,5 +1,5 @@
-1 directory  55.35% done
-└── 3.15/  55.35% done
+1 directory  55.23% done
+└── 3.15/  55.23% done
     ├── glossary.po                       99.0% translated 507/512
     ├── builtins/  96.80% done
     │   └── stdtypes.po                   96.0% translated 1635/1692
@@ -92,28 +92,29 @@
     │   ├── unicode.po                    18.0% translated  26/143
     │   └── urllib2.po                    97.0% translated   97/99
     ├── installing/  100.00% done
-    ├── library/  51.72% done
+    ├── library/  51.52% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
-    │   ├── argparse.po                   96.0% translated 419/432
+    │   ├── argparse.po                   96.0% translated 416/432
     │   ├── array.po                      81.0% translated  83/102
     │   ├── ast.po                        98.0% translated 344/348
-    │   ├── asyncio-dev.po                60.0% translated   51/84
-    │   ├── asyncio-eventloop.po          70.0% translated 301/429
+    │   ├── asyncio-dev.po                51.0% translated   44/85
+    │   ├── asyncio-eventloop.po          68.0% translated 301/439
     │   ├── asyncio-exceptions.po         94.0% translated   18/19
-    │   ├── asyncio-extending.po          88.0% translated   24/27
-    │   ├── asyncio-future.po             25.0% translated   17/66
-    │   ├── asyncio-graph.po              84.0% translated   27/32
+    │   ├── asyncio-extending.po          19.0% translated    9/47
+    │   ├── asyncio-future.po             24.0% translated   16/66
+    │   ├── asyncio-graph.po              62.0% translated   20/32
     │   ├── asyncio-llapi-index.po        99.0% translated 237/238
-    │   ├── asyncio-platforms.po          22.0% translated    6/27
+    │   ├── asyncio-platforms.po          21.0% translated    5/23
     │   ├── asyncio-policy.po             16.0% translated    6/36
     │   ├── asyncio-protocol.po           13.0% translated  26/194
+    │   ├── asyncio-queue.po              97.0% translated   48/49
     │   ├── asyncio-runner.po              9.0% translated    4/41
-    │   ├── asyncio-stream.po             66.0% translated  71/107
-    │   ├── asyncio-subprocess.po         96.0% translated   77/80
-    │   ├── asyncio-sync.po               12.0% translated  12/100
-    │   ├── asyncio-task.po               52.0% translated 165/313
-    │   ├── asyncio-threading.po           0.0% translated    0/21
+    │   ├── asyncio-stream.po             63.0% translated  71/111
+    │   ├── asyncio-subprocess.po         93.0% translated   75/80
+    │   ├── asyncio-sync.po               12.0% translated   12/99
+    │   ├── asyncio-task.po               50.0% translated 160/314
+    │   ├── asyncio-threading.po           0.0% translated    0/22
     │   ├── asyncio-tools.po               4.0% translated    1/23
     │   ├── asyncio.po                    83.0% translated   30/36
     │   ├── atexit.po                     47.0% translated   11/23
@@ -184,7 +185,8 @@
     │   ├── inspect.po                    34.0% translated 151/437
     │   ├── io.po                         21.0% translated  63/287
     │   ├── itertools.po                  74.0% translated 149/200
-    │   ├── linecache.po                  94.0% translated   16/17
+    │   ├── json.po                       98.0% translated 182/184
+    │   ├── linecache.po                  88.0% translated   15/17
     │   ├── locale.po                     99.0% translated 165/166
     │   ├── logging.handlers.po           63.0% translated 175/277
     │   ├── logging.po                    28.0% translated 107/376
@@ -229,9 +231,9 @@
     │   ├── signal.po                     91.0% translated 132/145
     │   ├── site.po                       43.0% translated  46/106
     │   ├── smtplib.po                    27.0% translated  36/131
-    │   ├── socket.po                     14.0% translated  55/392
+    │   ├── socket.po                     13.0% translated  55/395
     │   ├── sqlite3.po                    24.0% translated 117/481
-    │   ├── ssl.po                        10.0% translated  60/577
+    │   ├── ssl.po                        10.0% translated  60/578
     │   ├── statistics.po                 99.0% translated 247/248
     │   ├── struct.po                     46.0% translated  95/206
     │   ├── subprocess.po                 42.0% translated 140/326
@@ -300,7 +302,7 @@
     │   ├── mac.po                        98.0% translated   95/96
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    79.0% translated 496/621
-    └── whatsnew/  47.68% done
+    └── whatsnew/  47.59% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -312,6 +314,7 @@
         ├── 3.11.po                       99.0% translated 772/776
         ├── 3.12.po                       99.0% translated 906/909
         ├── 3.13.po                       99.0% translated 987/991
+        ├── 3.14.po                       99.0% translated 1105/1106
         ├── 3.2.po                        11.0% translated  66/576
         ├── 3.3.po                        19.0% translated 134/682
         ├── 3.4.po                        94.0% translated 489/517
@@ -319,4 +322,4 @@
         ├── 3.6.po                        42.0% translated 233/544
         ├── 3.7.po                        43.0% translated 246/568
         ├── 3.8.po                        99.0% translated 511/513
-        └── changelog.po                  24.0% translated 4026/16118
+        └── changelog.po                  24.0% translated 4026/16154
