@@ -5,17 +5,17 @@
 #
 # Translators:
 # python-doc bot, 2025
-# Adorilson Bezerra <adorilson@gmail.com>, 2026
 # Rafael Fontenelle <rffontenelle@gmail.com>, 2026
+# Adorilson Bezerra <adorilson@gmail.com>, 2026
 #
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Python 3.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-07 18:23+0000\n"
+"POT-Creation-Date: 2026-12-29 21:00+0000\n"
 "PO-Revision-Date: 2025-09-16 00:02+0000\n"
-"Last-Translator: Rafael Fontenelle <rffontenelle@gmail.com>, 2026\n"
+"Last-Translator: Adorilson Bezerra <adorilson@gmail.com>, 2026\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/python-doc/"
 "teams/5390/pt_BR/)\n"
 "MIME-Version: 1.0\n"
@@ -1908,6 +1908,11 @@ msgid ""
 "``close()`` method fails. The exception is ignored silently by default in "
 "release build. (Contributed by Victor Stinner in :issue:`18748`.)"
 msgstr ""
+"No modo de desenvolvimento (:option:`-X` ``dev``) e na :ref:`compilação de "
+"depuração <debug-build>`, o finalizador :class:`io.IOBase` agora registra a "
+"exceção se o método ``close()`` falhar. A exceção é ignorada silenciosamente "
+"por padrão na compilação de lançamento. (Contribuição de Victor Stinner "
+"em :issue:`18748`.)"
 
 #: ../../whatsnew/3.8.rst:919
 msgid "itertools"
@@ -1933,7 +1938,7 @@ msgstr ""
 
 #: ../../whatsnew/3.8.rst:928
 msgid "(Contributed by Lisa Roach in :issue:`34659`.)"
-msgstr "(Contribuído por Lisa Roach em :issue:`34659`.)"
+msgstr "(Contribuição de Lisa Roach em :issue:`34659`.)"
 
 #: ../../whatsnew/3.8.rst:932
 msgid "json.tool"
@@ -1959,9 +1964,9 @@ msgid ""
 "arguments."
 msgstr ""
 "Adicionado um argumento nomeado *force* a :func:`logging.basicConfig`. "
-"Quando definido como true, qualquer manipulador existente anexado ao logger "
-"raiz é removido e fechado antes de executar a configuração especificada "
-"pelos outros argumentos."
+"Quando definido como verdadeiro, qualquer manipulador existente anexado ao "
+"logger raiz é removido e fechado antes de executar a configuração "
+"especificada pelos outros argumentos."
 
 #: ../../whatsnew/3.8.rst:946
 msgid ""
@@ -1971,10 +1976,10 @@ msgid ""
 "configuration options using the interactive prompt or a Jupyter notebook."
 msgstr ""
 "Isso resolve um problema de longa data. Depois que um logger ou "
-"*basicConfig()* foi chamado, as chamadas subsequentes para *basicConfig()* "
-"foram ignoradas silenciosamente. Isso dificultava a atualização, a "
+"*basicConfig()* era chamado, as chamadas subsequentes para *basicConfig()* "
+"eram ignoradas silenciosamente. Isso dificultava a atualização, a "
 "experimentação ou o ensino das várias opções de configuração de log usando o "
-"prompt interativo ou um bloco de notas de Jupyter."
+"prompt interativo ou um bloco de notas do Jupyter."
 
 #: ../../whatsnew/3.8.rst:952
 msgid ""
@@ -2099,7 +2104,7 @@ msgid ""
 "int-like. (Contributed by Pablo Galindo in :issue:`33083`.)"
 msgstr ""
 "A função :func:`math.factorial` não aceita mais argumentos que não são "
-"parecidos com int. (Contribuição de Pablo Galindo em :issue:`33083`.)"
+"similares a inteiro. (Contribuição de Pablo Galindo em :issue:`33083`.)"
 
 #: ../../whatsnew/3.8.rst:1006
 msgid "mmap"
@@ -4326,7 +4331,7 @@ msgid ""
 "now. It will be removed in 3.10 or 4.0.  Read :ref:`arg-parsing` for detail. "
 "(Contributed by Inada Naoki in :issue:`36381`.)"
 msgstr ""
-"O uso de variantes ``#`` de formatos na análise ou construção de valor (por "
+"O uso de variantes de formatos ``#`` na análise ou construção de valor (por "
 "exemplo, :c:func:`PyArg_ParseTuple`, :c:func:`Py_BuildValue`, :c:func:`PyObject_CallFunction`, "
 "etc.) sem ``PY_SSIZE_T_CLEAN`` definido agora levanta "
 "``DeprecationWarning``. Será removido em 3.10 ou 4.0. Leia :ref:`arg-"
@@ -4383,7 +4388,7 @@ msgid ""
 "or any other custom allocator that uses :c:func:`PyObject_Init` "
 "or :c:macro:`!PyObject_INIT`."
 msgstr ""
-"Remove :c:macro:`Py_INCREF` do objeto de tipo após alocar uma instância, se "
+"Remova :c:macro:`Py_INCREF` do objeto de tipo após alocar uma instância, se "
 "houver. Isso pode ocorrer após "
 "chamar :c:macro:`PyObject_New`, :c:macro:`PyObject_NewVar`, :c:func:`PyObject_GC_New`, :c:func:`PyObject_GC_NewVar` "
 "ou qualquer outro alocador personalizado que use :c:func:`PyObject_Init` "
@@ -4408,13 +4413,24 @@ msgid ""
 "    return foo;\n"
 "}"
 msgstr ""
+"static foo_struct *\n"
+"foo_new(PyObject *type) {\n"
+"    foo_struct *foo = PyObject_GC_New(foo_struct, (PyTypeObject *) type);\n"
+"    if (foo == NULL)\n"
+"        return NULL;\n"
+"#if PY_VERSION_HEX < 0x03080000\n"
+"    // Workaround for Python issue 35810; no longer necessary in Python 3.8\n"
+"    Py_INCREF(type);\n"
+"#endif\n"
+"    return foo;\n"
+"}"
 
 #: ../../whatsnew/3.8.rst:2090
 msgid ""
 "Ensure that all custom ``tp_dealloc`` functions of heap-allocated types "
 "decrease the type's reference count."
 msgstr ""
-"Certifica-se de que todas as funções ``tp_dealloc`` personalizadas de tipos "
+"Certifique-se de que todas as funções ``tp_dealloc`` personalizadas de tipos "
 "alocados em heap diminuam a contagem de referências do tipo."
 
 #: ../../whatsnew/3.8.rst:2095
