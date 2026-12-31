@@ -1,5 +1,5 @@
-1 directory  55.24% done
-└── 3.15/  55.24% done
+1 directory  55.21% done
+└── 3.15/  55.21% done
     ├── glossary.po                       99.0% translated 507/512
     ├── builtins/  96.80% done
     │   └── stdtypes.po                   96.0% translated 1635/1692
@@ -92,7 +92,7 @@
     │   ├── unicode.po                    18.0% translated  26/143
     │   └── urllib2.po                    97.0% translated   97/99
     ├── installing/  100.00% done
-    ├── library/  51.52% done
+    ├── library/  51.49% done
     │   ├── abc.po                        78.0% translated   47/60
     │   ├── annotationlib.po              90.0% translated 143/158
     │   ├── argparse.po                   96.0% translated 416/432
@@ -197,7 +197,7 @@
     │   ├── mimetypes.po                  98.0% translated   67/68
     │   ├── mmap.po                       21.0% translated   18/84
     │   ├── msvcrt.po                     97.0% translated   47/48
-    │   ├── multiprocessing.po            50.0% translated 315/623
+    │   ├── multiprocessing.po            49.0% translated 307/623
     │   ├── multiprocessing.shared_memory.po  92.0% translated   52/56
     │   ├── netrc.po                      94.0% translated   18/19
     │   ├── numbers.po                    85.0% translated   30/35
@@ -266,7 +266,7 @@
     │   ├── unittest.mock.po              22.0% translated 101/448
     │   ├── unittest.po                   46.0% translated 263/566
     │   ├── urllib.parse.po               50.0% translated  89/176
-    │   ├── urllib.request.po             15.0% translated  47/303
+    │   ├── urllib.request.po             15.0% translated  47/304
     │   ├── uuid.po                       86.0% translated   68/79
     │   ├── venv.po                       99.0% translated 138/139
     │   ├── warnings.po                   45.0% translated  75/166
@@ -302,7 +302,7 @@
     │   ├── mac.po                        98.0% translated   95/96
     │   ├── unix.po                       98.0% translated   62/63
     │   └── windows.po                    79.0% translated 496/621
-    └── whatsnew/  47.61% done
+    └── whatsnew/  47.58% done
         ├── 2.2.po                        99.0% translated 214/215
         ├── 2.3.po                        83.0% translated 323/387
         ├── 2.4.po                        60.0% translated 192/318
@@ -321,4 +321,4 @@
         ├── 3.5.po                        22.0% translated 128/578
         ├── 3.6.po                        42.0% translated 233/544
         ├── 3.7.po                        43.0% translated 246/568
-        └── changelog.po                  24.0% translated 4026/16154
+        └── changelog.po                  24.0% translated 4026/16167
