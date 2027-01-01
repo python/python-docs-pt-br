@@ -30,6 +30,8 @@ fi
 cd locales/${PYDOC_LANGUAGE}/LC_MESSAGES
 set +e
 sphinx-lint 2> $(realpath "$rootdir/logs/sphinxlint.txt")
+# :source: paths must not be translated (breaks the source link)
+python3 "$rootdir/scripts/check_source_refs.py" >> $(realpath "$rootdir/logs/sphinxlint.txt")
 set -e
 
 cd "$rootdir"
